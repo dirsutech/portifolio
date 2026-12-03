@@ -1,0 +1,29 @@
+{%- comment -%}
+  Uma série inteira como UM item da lista de posts, com as partes na
+  ordem de leitura (em vez de N posts soltos em ordem de data).
+  Uso: {% include series-item.html series="radiacao" %}
+{%- endcomment -%}
+{%- assign _s = site.data.series[include.series] -%}
+{%- assign _sp = site.posts | where: "series", include.series | sort: "series_order" -%}
+{%- assign _stags = "" | split: "" -%}
+{%- for p in _sp -%}{%- assign _stags = _stags | concat: p.tags -%}{%- endfor -%}
+{%- assign _stags = _stags | uniq -%}
+<li class="post-item series-item" data-tags="{{ _stags | join: ',' | downcase }}" data-series="{{ include.series }}">
+  <a href="{{ _s.url | relative_url }}" class="post-item__link">
+    <div class="meta">
+      <span class="series-item__kicker">{{ _s.emoji }} Série · {{ _sp.size }} partes</span>
+      <span aria-hidden="true">·</span>
+      {% include date.html date=_sp.last.date %}
+    </div>
+    <h3 class="post-item__title">{{ _s.title }}</h3>
+    {% if _s.description %}<p class="post-item__desc">{{ _s.description }}</p>{% endif %}
+  </a>
+  <ol class="parts-list parts-list--compact">
+    {%- for p in _sp -%}
+    <li data-part="{{ p.url }}" data-tags="{{ p.tags | join: ',' | downcase }}">
+      <a href="{{ p.url | relative_url }}"><span class="parts-list__n">{{ forloop.index }}</span><span>{{ p.title }}</span></a>
+    </li>
+    {%- endfor -%}
+  </ol>
+  <a href="{{ _sp.first.url | relative_url }}" class="btn btn--primary btn--sm series-item__cta" data-series-cta="{{ include.series }}">Começar pela parte 1</a>
+</li>

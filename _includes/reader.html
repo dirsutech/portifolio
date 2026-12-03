@@ -1,0 +1,47 @@
+{%- comment -%}
+  Guia de leitura do post: UM só bloco que junta o índice do post
+  ("Nesta parte") e, se o post for de uma série, a lista de partes.
+  - Tela larga: barra lateral fixa ao lado do texto.
+  - Celular/tela estreita: barra compacta que gruda no topo e abre ao tocar.
+  Espera as variáveis _serie, _parts, _n_atual do layout post.html.
+{%- endcomment -%}
+<aside class="reader" id="reader" aria-label="Guia de leitura"{% unless _serie %} hidden{% endunless %}>
+  <details class="reader__box" id="readerBox">
+    <summary class="reader__summary">
+      {%- if _serie -%}
+      <span class="reader__kicker">{{ _serie.emoji }} Parte {{ _n_atual }} de {{ _parts.size }}</span>
+      {%- else -%}
+      <span class="reader__kicker">Neste post</span>
+      {%- endif -%}
+      <span class="reader__current" id="readerCurrent"></span>
+    </summary>
+
+    <div class="reader__body">
+      {%- if _serie -%}
+      {%- assign _pct = _n_atual | times: 100 | divided_by: _parts.size -%}
+      <div class="reader__series">
+        <a href="{{ _serie.url | relative_url }}" class="reader__series-title">{{ _serie.title }}</a>
+        <div class="reader__bar" aria-hidden="true"><span style="width: {{ _pct }}%"></span></div>
+      </div>
+      {%- endif -%}
+
+      <nav class="reader__toc" id="toc" aria-label="Seções deste post" hidden>
+        <p class="reader__label">Nesta parte</p>
+        <ol id="tocList"></ol>
+      </nav>
+
+      {%- if _serie -%}
+      <details class="reader__parts" id="readerParts">
+        <summary class="reader__label">Todas as partes ({{ _parts.size }})</summary>
+        <ol class="parts-list">
+          {%- for p in _parts -%}
+          <li data-part="{{ p.url }}"{% if p.url == page.url %} class="is-current" aria-current="page"{% endif %}>
+            <a href="{{ p.url | relative_url }}"><span class="parts-list__n">{{ forloop.index }}</span><span>{{ p.title }}</span></a>
+          </li>
+          {%- endfor -%}
+        </ol>
+      </details>
+      {%- endif -%}
+    </div>
+  </details>
+</aside>

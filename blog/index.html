@@ -25,9 +25,7 @@ description: Tudo o que estou estudando, explicado em posts.
   <section class="year-group">
     <h2 class="year-group__title">{{ year.name }}</h2>
     <ul class="post-list">
-      {% for post in year.items %}
-        {% include post-item.html post=post %}
-      {% endfor %}
+      {% include post-feed.html posts=year.items %}
     </ul>
   </section>
   {% endfor %}

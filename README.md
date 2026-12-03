@@ -54,7 +54,11 @@ _layouts/ _includes/ → estrutura das páginas (raramente precisa mexer)
 | Imagem | coloque em `assets/img/` e use `![descrição](/assets/img/arquivo.png)` |
 | Tabela | sintaxe normal de Markdown |
 
-Automático em todo post: tempo de leitura, índice (com 3+ subtítulos), barra de progresso, botão "Copiar" no código, links para post anterior/próximo e as tags viram filtros no blog.
+Automático em todo post: tempo de leitura, guia de leitura (índice com 3+ subtítulos, que vira barra lateral em tela larga e barra compacta no celular), barra de progresso, botão "Copiar" no código, links para post anterior/próximo e as tags viram filtros no blog.
+
+### Séries
+
+Para agrupar posts numa série, cadastre a série em `_data/series.yml` e use no cabeçalho do post `series: nome` e `series_order: 1`. A série aparece como **um item só** no blog (com as partes em ordem), cada parte mostra "Parte X de N" e o guia de leitura junta o índice da parte com a lista de partes. O site lembra (no navegador do leitor) quais partes já foram lidas e oferece "Continuar na parte X".
 
 > Datas no futuro não aparecem até chegar o dia. Os dois posts de exemplo podem ser apagados.
 

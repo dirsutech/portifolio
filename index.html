@@ -18,14 +18,16 @@ layout: default
 {% if s %}
 <section class="section" style="padding-bottom:0">
   <div class="container">
-    <a href="{{ s.url | relative_url }}" class="feature">
+    <a href="{{ s.url | relative_url }}" class="feature" data-series="radiacao">
       <span class="feature__emoji" aria-hidden="true">{{ s.emoji }}</span>
       <span>
         <span class="feature__kicker">Série em destaque</span>
         <span class="feature__title" style="display:block">{{ s.title }}</span>
         <span class="feature__desc">{{ s.description }}</span>
       </span>
-      <span class="btn btn--primary">Começar a ler</span>
+      <span class="btn btn--primary" data-series-cta="radiacao">Começar a ler</span>
+      {% assign sp = site.posts | where: "series", "radiacao" | sort: "series_order" %}
+      <ol hidden>{% for p in sp %}<li data-part="{{ p.url }}" data-href="{{ p.url | relative_url }}"></li>{% endfor %}</ol>
     </a>
   </div>
 </section>
@@ -39,9 +41,7 @@ layout: default
     </div>
     {% if site.posts.size > 0 %}
     <ul class="post-list">
-      {% for post in site.posts limit: 5 %}
-        {% include post-item.html post=post %}
-      {% endfor %}
+      {% include post-feed.html posts=site.posts limit=5 skip_series=s %}
     </ul>
     {% else %}
     <p class="empty">Nenhum post ainda. Em breve!</p>

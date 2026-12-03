@@ -10,9 +10,11 @@ A energia do núcleo atômico é um poder enorme, **para o bem ou para o mal**. 
 ## Ordem de leitura
 
 {% assign parts = site.posts | where: "series", "radiacao" | sort: "series_order" -%}
-<ol class="series-index">
+<p class="series-cta"><a href="{{ parts.first.url | relative_url }}" class="btn btn--primary" data-series-cta="radiacao">Começar pela parte 1</a></p>
+
+<ol class="series-index" data-series="radiacao">
 {%- for p in parts -%}
-<li><a href="{{ p.url | relative_url }}"><span class="series-index__n">{{ p.series_order }}</span><span class="series-index__body"><strong>{{ p.title }}</strong><small>{{ p.description }}</small></span></a></li>
+<li data-part="{{ p.url }}"><a href="{{ p.url | relative_url }}"><span class="series-index__n">{{ p.series_order }}</span><span class="series-index__body"><strong>{{ p.title }}</strong><small>{{ p.description }}</small></span></a></li>
 {%- endfor -%}
 </ol>
 
