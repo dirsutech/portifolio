@@ -7,62 +7,61 @@ series: radiacao
 series_order: 10
 ---
 
-Na parte 5, a bomba criou uma "paz pelo medo". Esta parte pergunta o que acontece quando o medo falha.
+Desde a Guerra Fria, governos e pesquisadores tentam prever como seria uma guerra nuclear por meio de jogos de guerra, simulações e cenários. Este texto parte desses exercícios: primeiro, apresenta os cenários mais conhecidos e o que se sabe do jogo de guerra Proud Prophet e dos falsos alarmes reais. Depois, explica a lógica da dissuasão, os efeitos físicos das armas, as pesquisas sobre inverno e fome nuclear e o tamanho atual dos arsenais, com base em documentos desclassificados, relatórios de institutos especializados e artigos científicos.
 
-> O centro deste post é um **cenário hipotético**, construído pelo vídeo estudado a partir de documentos e jogos de guerra reais. Não é uma previsão nem um fato histórico.
-{: .atencao }
+## Cenários de guerra nuclear
 
-## O jogo que sempre acabava mal
+O cenário mais discutido dos últimos anos está no livro Nuclear War: A Scenario, da jornalista americana Annie Jacobsen, publicado em 2024 e baseado em entrevistas com ex-funcionários de defesa. Nele, um míssil norte-coreano dá ao presidente americano cerca de seis minutos para decidir; a retaliação dos EUA sobrevoa a Rússia, é interpretada como ataque, e pulsos eletromagnéticos e trocas de mísseis levam ao colapso global em poucas horas. O livro teve grande repercussão, mas especialistas criticaram algumas premissas, como a ideia de que a Rússia não conseguiria distinguir mísseis rumo à Coreia do Norte de um ataque contra si, e certos detalhes técnicos sobre pulsos eletromagnéticos e sobre a duração das decisões. O cenário deve ser lido como um exercício de imaginação para mostrar como a lógica da dissuasão pode falhar, e não como previsão.
 
-Em **1983**, o governo Reagan encomendou um jogo de guerra secreto chamado **Proud Prophet** ("Profeta Orgulhoso"). Ele foi desenhado com a participação do economista **Thomas Schelling**, de Harvard, especialista em teoria dos jogos, e mais de 200 pessoas jogaram por duas semanas no National War College, em Washington.
+## O que a história real mostra: o jogo Proud Prophet
 
-Os cenários nunca foram revelados. Mas, segundo o pesquisador **Paul Bracken**, de Yale, não importava como o jogo começava: **terminava sempre em guerra nuclear total**. Naquele ano, EUA e URSS tinham juntos mais de **60 mil armas nucleares**.
+O Proud Prophet-83 foi um jogo de guerra realizado em junho de 1983 na Universidade de Defesa Nacional, em Washington, e envolveu mais de 200 pessoas em cerca de 12 dias de jogo. Teve uma particularidade rara: o secretário de Defesa, Caspar Weinberger, e o chefe do Estado-Maior Conjunto, general John Vessey, jogaram pessoalmente, em vez de serem representados por assessores. O economista Thomas Schelling, especialista em teoria dos jogos que mais tarde receberia o Nobel de Economia, ajudou a desenhar o exercício. O objetivo era testar estratégias então em debate, como ataques nucleares de demonstração, guerra nuclear limitada e ataques contra o comando soviético.
 
-## Os conceitos
+Segundo o cientista político Paul Bracken, de Yale, que participou como observador e relatou o jogo no livro The Second Nuclear Age (2012), todas as tentativas de uso limitado escalaram para uma guerra nuclear geral, com centenas de milhões de mortos. A lição teria contribuído para que a ideia de uma guerra nuclear controlável perdesse força no governo americano. O relatório oficial só foi desclassificado em 2012, e de forma parcial, sem as conclusões principais; por isso muito do que se diz sobre o jogo vem de depoimentos de participantes.
 
-- **Dissuasão:** não existe defesa real contra um ataque nuclear em massa. A única proteção é a **ameaça de retaliar**. Ninguém ataca porque sabe que será destruído também.
-- **Destruição mútua assegurada:** se os dois lados podem se destruir, nenhum começa. O nome em inglês, *Mutual Assured Destruction*, forma a sigla **MAD** ("louco").
-- **Lançamento sob aviso:** detectou um ataque, revide antes que os seus mísseis sejam destruídos no solo. Isso deixa os líderes com **minutos** para decidir.
-- **ICBM:** o míssil balístico intercontinental leva uma ogiva a quase qualquer ponto do planeta em **menos de 30 minutos**.
+## 1983, um ano perigoso
 
-### A tríade nuclear
+O Proud Prophet aconteceu num dos momentos mais tensos da Guerra Fria. Em 1º de setembro de 1983, um caça soviético derrubou o voo 007 da Korean Air Lines, com 269 pessoas a bordo. Em 26 de setembro, o sistema soviético de alerta por satélite Oko indicou o lançamento de cinco mísseis americanos; o tenente-coronel Stanislav Petrov, de plantão, julgou que era um erro e não repassou o alarme como ataque. A causa foi o reflexo do Sol em nuvens altas. Em novembro, o exercício da OTAN Able Archer 83, que simulava a escalada até o uso nuclear, foi interpretado por parte da liderança soviética como possível disfarce para um ataque real, e forças soviéticas entraram em alerta. Em 20 de novembro, o filme de TV The Day After, sobre uma guerra nuclear vista de uma cidade do Kansas, foi assistido por cerca de 100 milhões de americanos; Reagan escreveu em seu diário que o filme o deixou deprimido.
 
-| Meio | Vantagem | Problema |
-| --- | --- | --- |
-| **Bombardeiros** | podem ser **chamados de volta** | lentos, levam horas |
-| **Mísseis em silos (ICBMs)** | rápidos e precisos | depois de lançados, **não podem ser parados** |
-| **Submarinos** | invisíveis até o lançamento, com tempo de voo de poucos minutos | garantem o revide **mesmo com o governo destruído** |
+## Falsos alarmes
 
-## Os quase-acidentes reais
+A história registra vários falsos alarmes. Em 5 de outubro de 1960, o radar americano de alerta antecipado na Groenlândia interpretou o nascer da Lua como um ataque maciço de mísseis. Em 9 de novembro de 1979, uma fita de treinamento carregada por engano nos computadores do NORAD mostrou um ataque soviético completo, e bombardeiros chegaram a ser preparados. Em junho de 1980, um chip defeituoso de 46 centavos gerou novos alertas falsos. Em 25 de janeiro de 1995, um foguete científico lançado da Noruega foi confundido pelo radar russo com um míssil, e o presidente Boris Ieltsin chegou a abrir a maleta nuclear. Em 13 de janeiro de 2018, um alerta falso de míssil foi enviado aos celulares de todo o Havaí. Nenhum desses casos virou guerra porque, em algum ponto, pessoas desconfiaram dos sistemas.
 
-O medo não é teórico. Houve alarmes falsos de verdade:
+## Como funciona a dissuasão
 
-- **1960:** um radar americano confundiu o **nascer da Lua** com um ataque de centenas de mísseis soviéticos.
-- **1979:** uma fita de treinamento carregada por engano nos computadores do comando americano simulou um ataque soviético em massa.
-- **1983:** o oficial soviético **Stanislav Petrov** viu seu sistema acusar o lançamento de mísseis americanos. Ele desconfiou, não repassou o alarme como ataque, e estava certo: era o reflexo do Sol nas nuvens.
+A dissuasão nuclear se baseia na capacidade de segundo ataque: cada lado precisa ter certeza de que, mesmo atingido primeiro, poderá retaliar de forma devastadora. Daí a "tríade" de bombardeiros, mísseis em silos e submarinos, cada um com vantagens diferentes. Bombardeiros podem ser chamados de volta; mísseis em silos são rápidos, mas vulneráveis, o que cria pressão para lançá-los ao primeiro sinal de ataque (lançamento sob aviso); submarinos são difíceis de localizar e garantem a retaliação. Um míssil intercontinental leva cerca de 30 minutos entre Rússia e EUA; um míssil lançado de submarino perto da costa, menos de 15.
 
-## O cenário hipotético
+Nos EUA, a decisão de usar armas nucleares cabe só ao presidente, sem necessidade de aprovação do Congresso ou de outro funcionário. Ele é acompanhado o tempo todo por um assessor com a maleta nuclear, que contém as opções de ataque, e carrega um cartão com códigos de autenticação. A Rússia mantém o sistema Perimetr, chamado no Ocidente de Mão Morta, capaz de ordenar uma retaliação semiautomática se o comando for destruído.
 
-**Minuto 0.** A Coreia do Norte lança um míssil intercontinental rumo à costa leste dos Estados Unidos. Satélites detectam o lançamento em segundos. Em menos de três minutos, o alto comando é avisado. A dissuasão já falhou.
+## Os efeitos físicos de uma explosão
 
-**Minutos 5 a 11.** O presidente tem uns **seis minutos** para decidir. Rejeita a retaliação total e manda **bombardeiros**, que ainda podem voltar.
+Numa explosão nuclear na atmosfera, cerca de metade da energia vira onda de choque, cerca de um terço vira radiação térmica e o restante, radiação nuclear inicial e precipitação radioativa. A bola de fogo de uma arma de centenas de quilotons atinge centenas de metros de diâmetro; a onda de choque derruba prédios a quilômetros, e o pulso térmico causa queimaduras e incêndios ainda mais longe. A precipitação depende da altura: explosões no solo levantam toneladas de terra contaminada, explosões altas produzem menos precipitação local.
 
-**Minuto 24.** Um submarino norte-coreano dispara ogivas contra a costa oeste. O ataque está confirmado. Os EUA lançam dezenas de mísseis contra a Coreia do Norte.
+Uma explosão muito alta, acima da atmosfera, gera um pulso eletromagnético capaz de danificar eletrônicos numa área enorme. O teste americano Starfish Prime, de 1962, com 1,4 megaton a 400 km de altitude sobre o Pacífico, apagou iluminação pública e afetou telecomunicações no Havaí, a cerca de 1.400 km, e danificou vários satélites. A extensão do dano que um pulso desse tipo causaria nas redes elétricas atuais ainda é debatida.
 
-**O problema.** As rotas desses mísseis passam **sobre a Rússia**. Do ponto de vista russo, não dá para saber se são para a Coreia ou para Moscou. Pela lógica da destruição mútua assegurada, esperar é arriscado demais. A Rússia lança mais de mil armas contra os EUA e seus aliados.
+## Inverno e fome nuclear
 
-**Minuto 30.** Mais de mil ogivas cruzam o hemisfério norte. Os EUA revidam com tudo. São cerca de **2 mil mísseis** no ar.
+Em 1983, um grupo de cientistas liderado por Richard Turco e que incluía Carl Sagan (o estudo conhecido como TTAPS) propôs que a fumaça de cidades em chamas subiria à estratosfera e bloquearia a luz solar, causando um "inverno nuclear". Os primeiros modelos foram criticados por simplificações, mas estudos com modelos climáticos modernos, a partir de 2007, liderados por Alan Robock e Brian Toon, confirmaram o efeito. Em 2022, uma equipe liderada por Lili Xia publicou na Nature Food a estimativa mais citada: numa guerra total entre EUA e Rússia, com cerca de 150 milhões de toneladas de fuligem, a produção global de calorias cairia cerca de 90% em três a quatro anos, e mais de 5 bilhões de pessoas poderiam morrer de fome. Mesmo uma guerra regional entre Índia e Paquistão poderia causar mais de 2 bilhões de mortes. Nesses modelos, países do hemisfério sul como Austrália, Nova Zelândia, Argentina e Uruguai seriam os menos afetados; o Brasil sofreria quedas de produção importantes. Alguns pesquisadores, como os do laboratório de Los Alamos, defendem que a quantidade de fuligem que chegaria à estratosfera seria menor, e o tamanho do efeito segue em discussão.
 
-**Minutos 50 a 60.** Primeiro, explosões no alto da atmosfera geram **pulsos eletromagnéticos** que derrubam a rede elétrica. Depois, bunkers de comando e todas as grandes cidades são atingidos. O vídeo estima quase **meio bilhão de mortos** na primeira hora, podendo passar de **1 bilhão** nos dias seguintes. Governos deixam de existir.
+## Os arsenais hoje
 
-## Depois da primeira hora
+Segundo a Federação de Cientistas Americanos (FAS) e o SIPRI, o mundo tinha cerca de 12.187 ogivas nucleares em janeiro de 2026, das quais 9.745 em estoques militares e cerca de 4.000 instaladas em mísseis e bases de bombardeiros. Entre 2.100 e 2.200 estão em alerta elevado, prontas para lançamento em minutos. O pico foi de cerca de 70.300 ogivas em 1986. EUA e Rússia têm cerca de 86% do total. A redução recente vem do desmonte de ogivas aposentadas; os estoques operacionais voltaram a crescer, puxados principalmente pela China, e todos os nove países com armas nucleares estão modernizando seus arsenais. O último tratado que limitava os arsenais estratégicos de EUA e Rússia, o New START, tinha vencimento previsto para fevereiro de 2026, sem um acordo substituto negociado.
 
-- Os incêndios lançam tanta fumaça na atmosfera que bloqueiam parte da luz do Sol e esfriam o planeta: é o **inverno nuclear**. Colheitas falham por anos, e a fome mata mais do que as bombas.
-- **Brasil, Argentina, Austrália e África do Sul** estariam entre os menos atingidos diretamente, mas sofreriam com o clima, a contaminação e o colapso do comércio mundial.
-- Ainda sobrariam milhares de armas não usadas, nas mãos de quem sobrevivesse.
+## O tabu nuclear
 
-## A lição
+Desde Nagasaki, nenhuma arma nuclear foi usada em guerra, apesar de crises graves. Pesquisadores como Nina Tannenwald atribuem isso em parte a um "tabu nuclear", uma norma social e política que torna o uso impensável para os líderes. O Tratado de Não Proliferação (1968) limitou a difusão das armas, e o Tratado sobre a Proibição de Armas Nucleares, em vigor desde 2021, proibiu-as para os países que o ratificaram, mas nenhuma potência nuclear aderiu. Em 2024, o Nobel da Paz foi para a Nihon Hidankyo, organização dos sobreviventes de Hiroshima e Nagasaki, pelo trabalho de manter viva a memória do que essas armas fazem.
 
-A lógica da dissuasão exige responder a **qualquer** bomba com **todo** o poder. É isso que torna possível que um único míssil acabe com o mundo em uma hora. O vídeo termina com uma pergunta incômoda: se a humanidade sobrevivesse, **o que a impediria de fazer tudo de novo**?
+## Referências
 
-Hoje o mundo tem bem menos armas do que em 1983, cerca de 12 mil ogivas, mas ainda o suficiente para repetir o cenário.
+- JACOBSEN, Annie. Nuclear War: A Scenario. Nova York: Dutton, 2024.
+- BRACKEN, Paul. The Second Nuclear Age: Strategy, Danger, and the New Power Politics. Nova York: Times Books, 2012.
+- JOINT CHIEFS OF STAFF. Proud Prophet-83 After Action Report. Washington, 1983. Desclassificado parcialmente em 2012. Disponível em: <https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/MDR_Releases/FY12/12-M-1487.pdf>. Acesso em: 3 dez. 2026.
+- SCHLOSSER, Eric. Comando e Controle. São Paulo: Companhia das Letras, 2015.
+- HOFFMAN, David E. The Dead Hand: The Untold Story of the Cold War Arms Race and Its Dangerous Legacy. Nova York: Doubleday, 2009.
+- GLASSTONE, Samuel; DOLAN, Philip J. The Effects of Nuclear Weapons. 3. ed. Washington: U.S. Department of Defense; Department of Energy, 1977.
+- TURCO, R. P. et al. Nuclear winter: global consequences of multiple nuclear explosions. Science, v. 222, n. 4630, p. 1283-1292, 1983.
+- ROBOCK, A.; OMAN, L.; STENCHIKOV, G. L. Nuclear winter revisited with a modern climate model and current nuclear arsenals: still catastrophic consequences. Journal of Geophysical Research, v. 112, D13107, 2007.
+- XIA, Lili et al. Global food insecurity and famine from reduced crop, marine fishery and livestock production due to climate disruption from nuclear war soot injection. Nature Food, v. 3, p. 586-596, 2022.
+- KRISTENSEN, Hans M.; KORDA, Matt. World nuclear forces. In: SIPRI Yearbook 2026. Oxford: Oxford University Press, 2026.
+- FEDERATION OF AMERICAN SCIENTISTS. Status of World Nuclear Forces. Disponível em: <https://fas.org/issues/nuclear-weapons/status-world-nuclear-forces/>. Acesso em: 3 dez. 2026.
+- TANNENWALD, Nina. The Nuclear Taboo: The United States and the Non-Use of Nuclear Weapons since 1945. Cambridge: Cambridge University Press, 2007.

@@ -7,78 +7,56 @@ series: radiacao
 series_order: 9
 ---
 
-Em **18 de setembro de 1990**, o presidente Fernando Collor jogou duas pás de cal num buraco no meio da **Serra do Cachimbo**, no sul do Pará. Era um gesto simbólico: o buraco era um poço de mais de 300 metros, escavado para um possível **teste nuclear**. Ele fazia parte de um programa secreto da ditadura militar, descoberto só depois da volta da democracia.
+A história nuclear do Brasil atravessa oito décadas e quase todos os regimes políticos do país. Ela combina a busca civil por energia e autonomia tecnológica, a desconfiança das potências, um programa militar secreto durante a ditadura e, por fim, uma das experiências de confiança mútua mais bem-sucedidas entre países rivais, a parceria com a Argentina. Este texto se baseia em documentos diplomáticos desclassificados, no relatório da CPMI de 1990 e em estudos acadêmicos brasileiros e estrangeiros.
 
-Como o Brasil chegou tão perto de uma bomba?
+## Álvaro Alberto, o CNPq e as primeiras tentativas
 
-## Por que um país quer o átomo
+Nos anos 1940, o Brasil exportou areias monazíticas, ricas em tório e terras raras, para os Estados Unidos, em acordos que o governo considerou desvantajosos. O almirante Álvaro Alberto da Mota e Silva, representante brasileiro na Comissão de Energia Atômica da ONU entre 1946 e 1948, defendeu ali a política das "compensações específicas": o país só forneceria minerais estratégicos em troca de tecnologia. Ele também criticou o Plano Baruch, proposta americana de controle internacional que, na prática, preservaria o monopólio de quem já dominava a tecnologia.
 
-Os cinco membros permanentes do Conselho de Segurança da ONU (EUA, Rússia, China, Reino Unido e França) são também as cinco primeiras potências nucleares. Não é coincidência: **dominar a energia nuclear define o lugar de um país no mundo**. E, como ficou claro na parte 4, quem sabe enriquecer urânio para uma usina está a poucos passos de enriquecer para uma bomba.
+Em janeiro de 1951, no governo Vargas, foi criado o Conselho Nacional de Pesquisas (CNPq), presidido pelo próprio Álvaro Alberto, com a energia nuclear como uma de suas prioridades. Em 1953, ele negociou secretamente na Alemanha Ocidental a compra de três ultracentrífugas para enriquecimento de urânio. Em 1954, pouco antes do embarque, os equipamentos foram apreendidos em Göttingen pelas autoridades de ocupação aliadas, a pedido dos EUA. Com o suicídio de Vargas e a mudança de governo, a política nuclear passou a se alinhar ao programa americano Átomos para a Paz. Em 1956 foi criada a Comissão Nacional de Energia Nuclear (CNEN), e em 1957 entrou em operação em São Paulo o reator de pesquisa IEA-R1, de origem americana, o primeiro do hemisfério sul.
 
-## O ciclo do combustível
+## O ciclo do combustível e o ponto sensível do enriquecimento
 
-Para entender a história, vale conhecer as etapas do **ciclo do combustível nuclear**:
+O ciclo do combustível nuclear vai da mineração à geração de energia: o minério é transformado em concentrado de urânio (o yellowcake, ou "bolo amarelo"), que é convertido em hexafluoreto de urânio (UF6), enriquecido, reconvertido em pó de dióxido de urânio, prensado em pastilhas e montado em elementos combustíveis. O enriquecimento é a etapa sensível porque a mesma tecnologia que produz urânio a 4% para usinas pode, com mais tempo e estágios, produzir urânio a 90% para armas. Por isso o domínio do enriquecimento coloca um país na condição de "latência nuclear": capaz de fazer uma bomba se decidir, sem tê-la.
 
-1. **Mineração** do urânio
-2. **Beneficiamento**, que gera o concentrado de urânio
-3. **Conversão** em hexafluoreto de urânio (UF₆), que vira gás com pouco calor
-4. **Enriquecimento**, o aumento da proporção de urânio-235
-5. **Fabricação** do combustível
-6. **Geração** de energia no reator
+## A recusa ao TNP
 
-As etapas 3 e 4 são o **gargalo**, a parte que as potências não querem compartilhar. A ordem de quem dominou o ciclo conta a história da Guerra Fria: EUA (1945), União Soviética (1949), Reino Unido (1952), França (1960) e China (1964).
+O Brasil assinou em 1967 o Tratado de Tlatelolco, que proibia armas nucleares na América Latina, mas com ressalvas que adiaram sua plena vigência para o país. Quando o Tratado de Não Proliferação (TNP) foi aberto a assinaturas, em 1968, o governo militar se recusou a aderir. O diplomata João Augusto de Araújo Castro resumiu a crítica brasileira ao falar em "congelamento do poder mundial": o tratado dividia o mundo entre os cinco países com armas, que não tinham obrigações concretas de desarmamento, e todos os demais, que renunciavam a elas e aceitavam inspeções. O Brasil também defendia o direito a explosões nucleares "pacíficas", para obras de engenharia, ideia então discutida internacionalmente.
 
-## O pós-guerra: almirante Álvaro Alberto (1945 a 1964)
+Em 1971, o país encomendou à americana Westinghouse a usina de Angra 1, que só entraria em operação comercial em 1985 e ganhou o apelido de "vaga-lume" pelas paradas frequentes nos primeiros anos. O teste nuclear indiano de 1974 levou os EUA a restringir o fornecimento de combustível e tecnologia a países fora do TNP.
 
-- **1945:** o Brasil começa a exportar **areia monazítica** (rica em tório e terras-raras) para os Estados Unidos, pedindo em troca transferência de tecnologia. Ela nunca veio.
-- **1946:** nos debates da ONU sobre o controle da energia atômica, o Brasil é representado pelo **almirante Álvaro Alberto**, defensor da autossuficiência. As potências desconfiam.
-- **1951:** é criado o **CNPq**, o Conselho Nacional de Pesquisas, que nasce ligado às ambições nucleares. Álvaro Alberto tenta comprar **ultracentrífugas** da Alemanha Ocidental, mas a pressão americana bloqueia a venda.
-- **1955:** o governo JK compra um reator de pesquisa dos Estados Unidos.
-- **1957:** nasce a **Agência Internacional de Energia Atômica (AIEA)**.
-- **1962:** depois da Crise dos Mísseis de Cuba, impedir armas nucleares nas Américas vira prioridade americana.
+## O acordo com a Alemanha Ocidental
 
-## A ditadura e o Programa Paralelo (1964 a 1985)
+Em 27 de junho de 1975, o governo Geisel assinou com a Alemanha Ocidental o maior acordo nuclear entre um país desenvolvido e um em desenvolvimento até então. Previa até oito usinas e a transferência de todo o ciclo do combustível, sob salvaguardas da AIEA, e foi executado pela estatal Nuclebrás. O governo Carter pressionou Bonn para cancelar a parte de enriquecimento e reprocessamento, sem sucesso total, mas o acordo frustrou as expectativas: o método de enriquecimento por jato centrífugo, ainda experimental, nunca funcionou em escala industrial, Angra 2 só começou a operar em 2000 e Angra 3 continua inacabada. A frustração com o acordo ajudou a convencer militares e cientistas de que o país precisava desenvolver tecnologia própria.
 
-O golpe de 1964 alinhou o Brasil aos Estados Unidos, mas não na questão nuclear. O país **se recusou a assinar o Tratado de Não Proliferação (TNP)**, argumentando que o tratado congelava a vantagem de quem já tinha bomba.
+## O Programa Paralelo
 
-- **1968:** decisão de construir a usina de **Angra dos Reis**.
-- **1974:** a Índia testa sua primeira bomba, e a pressão internacional aumenta.
-- **1975:** o Brasil fecha um grande **acordo nuclear com a Alemanha Ocidental**. O *New York Times* chama a decisão de "loucura nuclear". O governo Carter, nos EUA, faz da não proliferação uma bandeira e atrasa o envio de urânio para Angra.
-- **1978:** começa o **Programa Paralelo**, secreto, conduzido pelos militares com institutos civis como o **IPEN**, em São Paulo. Tinha subprojetos para um minirreator de submarino e, principalmente, o **Projeto Ciclone**: as **ultracentrífugas**.
+No fim dos anos 1970, cada força armada iniciou, com institutos civis, projetos fora das salvaguardas internacionais, que ficaram conhecidos como Programa Nuclear Paralelo ou Autônomo. A Marinha, com o Instituto de Pesquisas Energéticas e Nucleares (IPEN), em São Paulo, e sob a liderança do então capitão Othon Luiz Pinheiro da Silva, desenvolveu ultracentrífugas para enriquecimento, com vistas ao submarino nuclear. O Exército trabalhou num reator a grafite capaz de produzir plutônio. A Aeronáutica, por meio do Centro Técnico Aeroespacial e do Instituto de Estudos Avançados, pesquisou enriquecimento a laser e, segundo investigações posteriores, estudos de artefatos explosivos; foi ela que escavou na base da Serra do Cachimbo, no Pará, um poço de cerca de 300 metros com características de local de teste subterrâneo. Parte do trabalho recebeu o nome de Projeto Solimões.
 
-### Como funciona uma centrífuga
+O enriquecimento em escala de laboratório foi alcançado no início dos anos 1980. Os técnicos contornaram embargos com engenharia reversa e compras discretas no exterior, e o Brasil também adquiriu urânio enriquecido da China nos anos 1980, num acordo que só veio a público depois. Em 4 de setembro de 1987, o presidente José Sarney anunciou em cadeia nacional que o país dominava o enriquecimento por ultracentrifugação; o Centro Experimental de Aramar, em Iperó (SP), foi inaugurado no ano seguinte. Pesquisadores ainda discutem até que ponto havia uma decisão política de construir a bomba ou apenas a intenção de chegar perto dela; o Carnegie Endowment, por exemplo, avalia que as evidências disponíveis não mostram um programa dedicado à produção de armas como os de Israel ou da África do Sul, e sim uma facção que defendia essa opção.
 
-O urânio-235 é só 1,27% mais leve que o urânio-238. Dentro de um cilindro que gira dezenas de milhares de vezes por segundo, com forças de milhões de vezes a gravidade, o gás com o isótopo mais leve se concentra perto do eixo. Repetindo isso em cascata, a proporção de urânio-235 sobe aos poucos. O que sobra, o **urânio empobrecido**, vira contrapeso e munição perfurante.
+## Brasil e Argentina: da rivalidade à confiança
 
-### Espionagem à brasileira
+A Argentina tinha um programa nuclear mais antigo e, nos anos 1970, mais avançado. A rivalidade entre os dois países incluiu a disputa sobre o aproveitamento do rio Paraná, resolvida em 1979 pelo acordo tripartite Itaipu-Corpus, que abriu caminho para a cooperação nuclear assinada em 1980. Em 30 de novembro de 1985, os presidentes Sarney e Raúl Alfonsín assinaram a Declaração de Foz do Iguaçu sobre política nuclear. Seguiram-se visitas recíprocas a instalações sensíveis: Sarney esteve na planta argentina de enriquecimento de Pilcaniyeu em 1987, e Alfonsín em Aramar em 1988. Em julho de 1991, o Acordo de Guadalajara criou a Agência Brasileiro-Argentina de Contabilidade e Controle de Materiais Nucleares (ABACC), com sede no Rio de Janeiro, e em dezembro daquele ano o Acordo Quadripartite, com a AIEA, colocou todas as atividades nucleares dos dois países sob salvaguardas. A ABACC é até hoje o único organismo binacional de salvaguardas do mundo.
 
-Segundo o vídeo, o programa usou métodos dignos de filme: uma **bomba de vácuo** alemã veio escondida em **mala diplomática**, e o IPEN a copiou e aperfeiçoou. Centrífugas velhas chegaram em **caixas de eletrodomésticos**, e um diplomata trouxe da França 101 peças especiais de forma irregular.
+## A redemocratização e o fim do projeto militar
 
-Em **1984**, o IPEN enriqueceu urânio com **tecnologia 100% nacional**.
+Em 1985, Sarney criou uma comissão de avaliação do programa nuclear, presidida pelo físico José Israel Vargas, que recomendou maior transparência e controle civil. O acidente com césio-137 em Goiânia, em 1987, que matou quatro pessoas, aumentou a desconfiança da sociedade em relação à área. A Constituição de 1988 determinou, no artigo 21, que toda atividade nuclear em território nacional só é admitida para fins pacíficos e mediante aprovação do Congresso. Em 18 de setembro de 1990, Fernando Collor jogou simbolicamente uma pá de cal no poço da Serra do Cachimbo, e no mesmo ano o Congresso instalou uma Comissão Parlamentar Mista de Inquérito sobre o Programa Paralelo, cujo relatório final está disponível na biblioteca do Senado. O Brasil completou sua adesão a Tlatelolco em 1994 e aderiu ao TNP em 1998, no governo Fernando Henrique Cardoso.
 
-## A Argentina: rival que virou parceira
+## O Brasil nuclear hoje
 
-A Argentina era a rival histórica, também vivia uma ditadura e também recusava o TNP. Tudo indicava uma **corrida nuclear** sul-americana. Aconteceu o contrário:
+Angra 1 e Angra 2 geram cerca de 2% a 3% da eletricidade do país, e Angra 3 segue em discussão, com obras paralisadas e retomadas várias vezes desde os anos 1980. A INB enriquece urânio em Resende (RJ) com centrífugas desenvolvidas pela Marinha e, em 2016, fechou a primeira venda de urânio enriquecido ao exterior: quatro toneladas de pó de dióxido de urânio para o reator argentino Carem. A Marinha conduz o Programa de Desenvolvimento de Submarinos (Prosub), que inclui o primeiro submarino brasileiro de propulsão nuclear, batizado de Álvaro Alberto. O uso de combustível nuclear em submarinos de um país sem armas nucleares exige um arranjo especial de salvaguardas com a AIEA, ainda em negociação. O Brasil não assinou o Protocolo Adicional da AIEA, que permitiria inspeções mais amplas, posição justificada pela diplomacia brasileira com a proteção de tecnologia própria e com a existência da ABACC.
 
-- Em 1980, os dois países começaram a **cooperar**: a Argentina fornecia combustível, e o Brasil, equipamento pesado.
-- Em 1983, o Brasil foi avisado **antes** de a Argentina anunciar que dominava o ciclo.
-- A aproximação nuclear ajudou até a resolver a disputa sobre a usina de **Itaipu**.
+## Referências
 
-> Segundo o vídeo, houve militares que sonharam com uma explosão "comemorativa" no fim da ditadura. Não aconteceu. Em 15 de março de 1985, José Sarney tomou posse, e a democracia voltou sem cogumelo atômico.
-{: .nota }
-
-## A democracia fecha o poço (1985 a 1998)
-
-- **1985:** acordo nuclear de cooperação com a Argentina.
-- **1986 e 1987:** Chernobyl e o **acidente do césio-137 em Goiânia** (parte 8) esfriam o entusiasmo nuclear.
-- **1987:** o Brasil anuncia ao mundo que **domina o enriquecimento** de urânio.
-- **1988:** a Constituição determina que a atividade nuclear no Brasil só pode ter **fins pacíficos**.
-- **1990:** Collor fecha o poço da Serra do Cachimbo. Uma comissão do Congresso investiga o programa: repreende o segredo, mas reconhece o resultado técnico.
-- **1991:** Brasil e Argentina criam uma agência conjunta para fiscalizar um ao outro, a **ABACC**, que existe até hoje.
-- **1998:** o Brasil adere ao **TNP**, já sabendo produzir o próprio combustível.
-
-Hoje o país produz combustível nuclear, tem as usinas de Angra e desenvolve um **submarino de propulsão nuclear**.
-
-## A lição
-
-A política nuclear brasileira foi notavelmente constante por mais de 70 anos, atravessando a democracia, a ditadura e a democracia de novo: **autonomia tecnológica sem depender das potências**. A energia nuclear gerou desconfiança e segredo, mas também gerou o CNPq e transformou o maior rival do Brasil num parceiro. A mesma tecnologia, outra escolha.
+- PATTI, Carlo. Brazil in the Global Nuclear Order, 1945-2018. Baltimore: Johns Hopkins University Press, 2021.
+- KASSENOVA, Togzhan. Brazil's Nuclear Kaleidoscope: An Evolving Identity. Washington: Carnegie Endowment for International Peace, 2014.
+- CIRINCIONE, Joseph; WOLFSTHAL, Jon B.; RAJKUMAR, Miriam. A Brief History of the Brazilian Nuclear Program. In: Deadly Arsenals. Washington: Carnegie Endowment for International Peace, 2005. Disponível em: <https://carnegieendowment.org/research/2004/08/a-brief-history-of-the-brazilian-nuclear-program>. Acesso em: 3 dez. 2026.
+- BRASIL. Congresso Nacional. Comissão Parlamentar Mista de Inquérito destinada a apurar o Programa Autônomo de Energia Nuclear, também conhecido como "Programa Paralelo". Relatório final. Brasília: Senado Federal, 1990. Disponível em: <http://www2.senado.leg.br/bdsf/handle/id/194598>. Acesso em: 3 dez. 2026.
+- BRASIL. Constituição da República Federativa do Brasil de 1988, art. 21, XXIII.
+- MALLEA, Rodrigo; SPEKTOR, Matias; WHEELER, Nicholas J. (org.). The Origins of Nuclear Cooperation: A Critical Oral History between Argentina and Brazil. Washington: Woodrow Wilson Center; Rio de Janeiro: FGV, 2015.
+- WILSON CENTER DIGITAL ARCHIVE. Coleção Brazilian Nuclear History. Disponível em: <https://digitalarchive.wilsoncenter.org>. Acesso em: 3 dez. 2026.
+- ABACC. História e linha do tempo. Disponível em: <https://www.abacc.org.br>. Acesso em: 3 dez. 2026.
+- ARMS CONTROL ASSOCIATION. Brazil's Nuclear History. Arms Control Today, out. 2005. Disponível em: <https://www.armscontrol.org/act/2005-10/brazils-nuclear-history>. Acesso em: 3 dez. 2026.
+- WORLD NUCLEAR NEWS. Brazil to export enriched uranium. 2016. Disponível em: <https://world-nuclear-news.org/articles/brazil-to-export-enriched-uranium>. Acesso em: 3 dez. 2026.
+- ANDRADE, Ana Maria Ribeiro de. A opção nuclear: 50 anos rumo à autonomia. Rio de Janeiro: Museu de Astronomia e Ciências Afins, 2006.

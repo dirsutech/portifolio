@@ -7,48 +7,52 @@ series: radiacao
 series_order: 6
 ---
 
-Depois de Hiroshima e Nagasaki, Los Alamos tinha pronto um terceiro núcleo de plutônio para uma bomba igual à Fat Man: uma esfera de liga de plutônio e gálio com **6,2 kg** e **8,9 cm de diâmetro**, mais ou menos do tamanho de uma laranja, apelidada de **Rufus**. A rendição do Japão cancelou o ataque e fez dela uma peça de laboratório. Em menos de um ano, ela matou duas pessoas e ganhou um apelido: **o núcleo do demônio**.
+A história do "núcleo do demônio" é pequena em escala, uma esfera de metal do tamanho de uma laranja, mas é um dos casos mais estudados da segurança nuclear. Os dois acidentes que ela causou em Los Alamos, em 1945 e 1946, produziram os primeiros registros médicos detalhados da síndrome aguda da radiação em humanos e mudaram para sempre a forma de fazer experimentos com material físsil. Este texto aborda a origem do núcleo, a física dos experimentos, a reconstituição dos dois acidentes a partir de relatórios do próprio laboratório e o que eles ensinaram.
 
-## O que é "massa crítica"
+## A terceira bomba
 
-**Massa crítica** é o mínimo de material para a reação em cadeia se sustentar sozinha, em equilíbrio. Acima disso, a massa fica **supercrítica**: a reação dispara e libera energia rapidamente, como numa bomba.
+No verão de 1945, o plutônio produzido nos reatores de Hanford, no estado de Washington, chegava a Los Alamos para virar núcleos de bomba. Os dois primeiros foram usados no teste Trinity, em 16 de julho, e na bomba Fat Man, lançada sobre Nagasaki em 9 de agosto. Um inventário de 30 de agosto mostra que um terceiro núcleo estava pronto e chegou a ser preparado para envio à base de onde partiria um eventual terceiro ataque. Com a rendição japonesa, anunciada em 15 de agosto, o núcleo ficou em Los Alamos para experimentos. Ele tinha o apelido de Rufus.
 
-Uma esfera de plutônio sozinha está um pouco **abaixo** do ponto crítico: nêutrons demais escapam pela superfície e a reação em cadeia não se sustenta.
+Como os anteriores, era uma esfera maciça de 6,2 kg, com 8,9 cm de diâmetro, feita de plutônio ligado a cerca de 1% de gálio. O gálio estabiliza o plutônio numa forma cristalina mais fácil de moldar; a esfera era revestida de níquel para conter a contaminação. Sozinha, ela era subcrítica, com uma margem pequena: foi projetada para chegar à supercriticalidade quando comprimida pelos explosivos da bomba.
 
-Mas se algo **refletir** os nêutrons de volta para dentro, a mesma esfera passa do limite. Os cientistas faziam experimentos justamente para medir esse limite com precisão: aproximavam materiais refletores e observavam a contagem de nêutrons subir.
+## Massa crítica e os experimentos de criticalidade
 
-Era um trabalho feito **à mão**. **Richard Feynman** apelidou esses testes de **"fazer cócegas na cauda do dragão adormecido"**.
+O comportamento de uma massa de material físsil é descrito pelo fator de multiplicação k, o número médio de nêutrons de uma geração que provoca fissões na geração seguinte. Com k menor que 1, a reação morre; com k igual a 1, ela se mantém (é o estado crítico de um reator); com k maior que 1, cresce. Quando a reação é sustentada só pelos nêutrons emitidos imediatamente na fissão, sem depender dos nêutrons atrasados emitidos segundos depois por produtos de fissão, diz-se que o sistema está "pronto-crítico". Nesse regime a potência cresce em milionésimos de segundo, rápido demais para qualquer reação humana. Foi isso que aconteceu nos dois acidentes.
 
-## Acidente 1: Harry Daghlian (agosto de 1945)
+A massa crítica não é um número fixo: depende da forma, da densidade e do que cerca o material. Um refletor de nêutrons, como carboneto de tungstênio ou berílio, devolve ao núcleo nêutrons que escapariam, e reduz a massa necessária. Os experimentos de Los Alamos mediam exatamente quão perto da criticalidade um núcleo ficava com cada configuração de refletor, informação essencial para o projeto e o transporte seguro das armas. Em 1945, Otto Frisch tinha conduzido um experimento ainda mais ousado, o "Dragão", em que um pedaço de hidreto de urânio caía por um orifício no restante do material e o sistema ficava supercrítico por uma fração de segundo. Richard Feynman comparou esse tipo de trabalho a fazer cócegas na cauda de um dragão adormecido, e a expressão passou a ser usada para os experimentos manuais de criticalidade.
 
-Na noite de **21 de agosto de 1945**, menos de uma semana depois da rendição do Japão, o físico Harry Daghlian, de 24 anos, trabalhava **sozinho**, contra os protocolos (só havia um segurança na sala). Ele empilhava **blocos de carbeto de tungstênio**, um refletor de nêutrons, em volta da esfera.
+## Harry Daghlian, 21 de agosto de 1945
 
-Ao aproximar o último bloco, os contadores indicaram que a esfera ia ficar crítica. Ele puxou a mão, e **o bloco caiu sobre o núcleo**. Para tirá-lo, Daghlian precisou desmontar a pilha com as mãos.
+Haroutune "Harry" Daghlian, físico de 24 anos, voltou ao laboratório à noite, depois do jantar, para continuar uma série de medidas, contrariando a regra de não trabalhar sozinho com material físsil; a única outra pessoa na sala era um guarda de segurança, sentado a alguns metros. Ele empilhava tijolos de carboneto de tungstênio em volta do núcleo e acompanhava a contagem de nêutrons. Ao aproximar mais um tijolo, percebeu pelos instrumentos que o conjunto ficaria supercrítico, tentou recuar e deixou o tijolo cair sobre o arranjo. Houve um clarão azul. Daghlian afastou o tijolo e desmontou parte da pilha com as mãos.
 
-Houve um clarão azul e uma onda de calor. Ele recebeu uma dose enorme, teve queimaduras na mão e náuseas, e morreu **25 dias depois**, de síndrome aguda da radiação.
+A dose estimada foi de cerca de 2 Gy de nêutrons e 1,1 Gy de raios gama no corpo, com doses muito maiores na mão direita, que ficou coberta de bolhas e necrose. Ele morreu em 15 de setembro de 1945, 25 dias depois, de falha da medula óssea e complicações. Foi a primeira morte por acidente de criticalidade da história. O guarda recebeu uma dose bem menor.
 
-## Acidente 2: Louis Slotin (maio de 1946)
+## Louis Slotin, 21 de maio de 1946
 
-O físico canadense **Louis Slotin** era o maior especialista nesses testes e já tinha feito dezenas deles. Ele queria deixar o laboratório e voltar a dar aulas, mas antes precisava treinar o substituto, **Alvin Graves**. O método dele era ainda mais arriscado: cobria a esfera com **duas metades de uma concha de berílio** e mantinha uma fresta entre elas usando... **uma chave de fenda**.
+Louis Slotin, físico canadense de 35 anos, era o principal especialista do laboratório na montagem de núcleos e tinha participado da montagem do Gadget testado em Trinity. Ele planejava deixar Los Alamos e estava treinando o substituto, Alvin Graves. Naquele dia, diante de sete pessoas, demonstrava um experimento em que o núcleo ficava entre duas semiesferas de berílio. A semiesfera de cima era baixada lentamente, e a abertura entre as duas era mantida por uma chave de fenda, em vez dos calços de segurança previstos. Fermi e outros colegas teriam advertido que o método era perigoso.
 
-**Enrico Fermi** teria avisado que, se continuasse assim, ele estaria morto em um ano.
+A chave de fenda escorregou, a casca superior fechou-se sobre o núcleo, e o sistema ficou pronto-crítico por cerca de meio segundo. Houve o clarão azul e uma onda de calor. Slotin, com um movimento do pulso, jogou a semiesfera ao chão e interrompeu a reação. Seu corpo, inclinado sobre o arranjo, blindou parcialmente os outros. A dose estimada que recebeu foi de cerca de 10 Gy de nêutrons e mais de 1 Gy de gama, com doses ainda maiores nas mãos. Ele morreu em 30 de maio de 1946, nove dias depois. Graves, que estava logo atrás, recebeu dose alta, mas sobreviveu, com sequelas, e morreu de infarto em 1965. Os demais receberam doses menores. Estudos de acompanhamento publicados por médicos de Los Alamos em 1979 analisaram a saúde dos sobreviventes desses acidentes ao longo de décadas.
 
-Em **21 de maio de 1946**, numa demonstração para colegas, a chave de fenda escorregou. A concha se fechou, e a sala viu um **clarão azul** e sentiu uma onda de calor. Slotin jogou a metade de cima no chão com a mão, interrompendo a reação, e com isso provavelmente salvou os outros sete presentes.
+## O clarão azul
 
-Slotin morreu **nove dias depois**, no mesmo hospital e com a mesma equipe médica que tinha tratado Daghlian. Graves, que estava logo atrás dele, recebeu uma dose alta e sobreviveu com sequelas. Outros presentes tiveram leucemia anos depois, possivelmente ligada ao acidente.
+Testemunhas dos dois acidentes descreveram um clarão azul. A explicação mais aceita é a fluorescência do ar: a radiação intensa excita moléculas de nitrogênio e oxigênio, que devolvem a energia emitindo luz azul e ultravioleta. Não é o mesmo fenômeno da luz azul das piscinas de reatores, a radiação Cherenkov, que ocorre quando partículas carregadas viajam mais rápido que a luz na água. Alguns sobreviventes de acidentes de criticalidade relataram também gosto metálico na boca e sensação de calor.
 
-> O **clarão azul** que as testemunhas descrevem é a luz emitida pelo ar quando é ionizado por uma rajada intensa de radiação. É um sinal de que a dose foi altíssima.
-{: .nota }
+## O que veio depois
 
-## O que mudou
+Depois do acidente de Slotin, Los Alamos proibiu experimentos manuais de criticalidade. Eles passaram a ser feitos por controle remoto, numa instalação isolada, com os operadores a cerca de 400 metros de distância. O núcleo, que seria usado nos testes nucleares da Operação Crossroads, no atol de Bikini, em 1946, acabou derretido e seu plutônio foi reaproveitado em outros núcleos. O apelido Demon Core só se popularizou décadas depois.
 
-Depois do segundo acidente, Los Alamos **acabou com os experimentos críticos feitos à mão**. Eles passaram a ser controlados à distância, com máquinas e pessoas a centenas de metros. O núcleo do demônio, que seria usado num teste de bomba, acabou derretido e o material, reaproveitado.
+Os casos de Daghlian e Slotin abrem a lista de acidentes de criticalidade compilada por Los Alamos. A revisão publicada em 2000 registra 60 acidentes no mundo entre 1945 e 1999, com 21 mortes, divididos entre experimentos e reatores de pesquisa e instalações de processamento de material nuclear. Alguns envolveram doses maiores que as dos dois físicos: em 1958, o operador Cecil Kelley, também em Los Alamos, morreu 35 horas depois de um acidente num tanque de solução de plutônio; em 1999, na usina de combustível de Tokaimura, no Japão, dois trabalhadores morreram após receber doses estimadas em cerca de 17 e 10 Sv.
 
-## A lição
+As lições se tornaram princípios da segurança de criticalidade: nunca depender de uma única barreira, usar dispositivos que falhem para o lado seguro (o calço que impede o fechamento, e não a mão que segura), limitar quem e quando pode manusear material físsil e separar fisicamente as pessoas do experimento.
 
-Os dois acidentes não aconteceram por desconhecimento. Os físicos sabiam exatamente o risco. Aconteceram porque **o procedimento perigoso tinha virado rotina**:
+## Referências
 
-- Daghlian trabalhou sozinho e à noite.
-- Slotin usou uma ferramenta improvisada num experimento que já tinha dado certo muitas vezes.
-
-É o mesmo padrão que aparece em Chernobyl (parte 7): gente competente que ignora regras porque "sempre funcionou". **Normas de segurança existem por um motivo**, e geralmente esse motivo é alguém que morreu.
+- McLAUGHLIN, Thomas P. et al. A Review of Criticality Accidents: 2000 Revision. LA-13638. Los Alamos: Los Alamos National Laboratory, 2000.
+- HEMPELMANN, Louis H.; LISCO, Hermann; HOFFMAN, Joseph G. The acute radiation syndrome: a study of nine cases and a review of the problem. Annals of Internal Medicine, v. 36, n. 2, p. 279-510, 1952.
+- HEMPELMANN, Louis H.; LUSHBAUGH, Clarence C.; VOELZ, George L. What has happened to the survivors of the early Los Alamos nuclear accidents? In: The Medical Basis for Radiation Accident Preparedness. Oak Ridge, 1979. LA-UR-79-2802.
+- WELLERSTEIN, Alex. The Demon Core and the Strange Death of Louis Slotin. The New Yorker, 21 maio 2016.
+- WELLERSTEIN, Alex. The third core's revenge. Restricted Data: The Nuclear Secrecy Blog. Disponível em: <https://blog.nuclearsecrecy.com/?p=4447>. Acesso em: 3 dez. 2026.
+- AMERICAN PHYSICAL SOCIETY. May 21, 1946: Louis Slotin Becomes Second Victim of "Demon Core". APS News, maio 2014. Disponível em: <https://aps.org/apsnews/2014/05/slotin>. Acesso em: 3 dez. 2026.
+- INTERNATIONAL ATOMIC ENERGY AGENCY. Report on the Preliminary Fact Finding Mission Following the Accident at the Nuclear Fuel Processing Facility in Tokaimura, Japan. Viena: IAEA, 1999.
+- RHODES, Richard. The Making of the Atomic Bomb. Nova York: Simon & Schuster, 1986.
+- DEMON core. In: Wikipedia. Disponível em: <https://en.wikipedia.org/wiki/Demon_core>. Acesso em: 3 dez. 2026.
