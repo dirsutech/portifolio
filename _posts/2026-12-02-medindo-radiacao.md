@@ -92,7 +92,3 @@ dose_a_distancia(100, 10)  # 1    -> a 10 metros, 100x menos
 - O perigo agudo começa na casa do **sievert inteiro**, mil vezes acima disso.
 
 Na próxima parte: o que exatamente essa energia faz com as células.
-
----
-
-**Fontes:** [As coisas mais radioativas do universo (vídeo no YouTube)](https://www.youtube.com/watch?v=VBMO4b7p1EU) e o [comunicado da ONU sobre a revisão do UNSCEAR](https://unis.unvienna.org/unis/en/pressrels/2026/unisous453.html). As doses de exames variam conforme o equipamento e a fonte consultada.

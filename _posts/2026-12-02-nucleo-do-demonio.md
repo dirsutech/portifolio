@@ -52,7 +52,3 @@ Os dois acidentes não aconteceram por desconhecimento. Os físicos sabiam exata
 - Slotin usou uma ferramenta improvisada num experimento que já tinha dado certo muitas vezes.
 
 É o mesmo padrão que aparece em Chernobyl (parte 7): gente competente que ignora regras porque "sempre funcionou". **Normas de segurança existem por um motivo**, e geralmente esse motivo é alguém que morreu.
-
----
-
-**Fonte estudada:** [O núcleo do demônio (vídeo no YouTube)](https://www.youtube.com/watch?v=8_kEJRQBRwc).

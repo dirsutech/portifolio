@@ -50,7 +50,3 @@ O depósito foi projetado para durar uns **300 anos**: são **dez meias-vidas** 
 Goiânia mostra que o perigo não está só em usinas e bombas. Fontes radioativas existem em hospitais, indústrias e universidades, e precisam de **controle do começo ao fim da vida útil**. Depois de 1987, o Brasil endureceu as regras de licenciamento e fiscalização de fontes, e o caso virou referência mundial em resposta a emergências radiológicas.
 
 Também mostra o lado humano: ninguém ali sabia o que era radiação. O brilho azul parecia mágico. **Informação também é proteção.**
-
----
-
-**Fontes:** [Secretaria de Saúde de Goiás, "História do Césio 137 em Goiânia"](https://goias.gov.br/saude/historia-do-cesio-137-em-goiania/), [Ministério Público Federal, linha do tempo do caso](https://www.mpf.mp.br/atuacao/como-e-a-atuacao-do-mpf/casos-de-destaque/casos-historicos/cesio-137/linha-do-tempo) e [Revista UFG](https://revistas.ufg.br/revistaufg/article/viewFile/48158/23497). As fontes divergem no volume de rejeitos e no número de vítimas ao longo dos anos.

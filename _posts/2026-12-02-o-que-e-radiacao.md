@@ -99,7 +99,3 @@ Há outra regra que vale guardar: **meia-vida curta significa material muito ati
 4. A **meia-vida** diz quão rápido isso acontece.
 
 Na próxima parte, a pergunta é: **quanto** de radiação é perigoso?
-
----
-
-**Fonte estudada:** [Por que alguns átomos são radioativos (vídeo no YouTube)](https://www.youtube.com/watch?v=rp23VfN5Xs4). As meias-vidas da tabela são valores de referência.

@@ -70,7 +70,3 @@ Porque, na medicina, o **benefício costuma superar muito o risco**:
 - **Medicina nuclear:** o iodo-131 que causou câncer em Chernobyl é usado, em dose controlada, para **tratar** doenças da tireoide.
 
 A mesma física que adoece é a que cura. Tudo depende de dose, controle e cuidado, e essa é a frase que mais se repete nesta série.
-
----
-
-**Fonte estudada:** [Os efeitos da radiação no corpo humano (vídeo no YouTube)](https://www.youtube.com/watch?v=xFxRQdb1s5c). As faixas de dose são aproximadas e servem para dar ordem de grandeza.

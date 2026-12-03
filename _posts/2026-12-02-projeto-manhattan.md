@@ -80,7 +80,3 @@ A bomba trouxe uma paz baseada no **medo**: nenhuma grande potência poderia ata
 
 > O vídeo estudado termina com uma imagem: a tecnologia é como uma **planta venenosa**. A mesma planta pode virar remédio ou veneno. O uso é responsabilidade humana. E lembra que a mesma física também é **energia limpa**, que parte do mundo abandonou por medo.
 {: .nota }
-
----
-
-**Fonte estudada:** [Como foi feita a primeira bomba atômica (vídeo no YouTube)](https://www.youtube.com/watch?v=6fsuiVHtEfc), um documentário longo. Números de vítimas e de potência variam entre fontes e foram arredondados.

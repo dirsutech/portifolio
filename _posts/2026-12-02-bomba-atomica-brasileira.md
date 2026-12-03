@@ -82,7 +82,3 @@ Hoje o país produz combustível nuclear, tem as usinas de Angra e desenvolve um
 ## A lição
 
 A política nuclear brasileira foi notavelmente constante por mais de 70 anos, atravessando a democracia, a ditadura e a democracia de novo: **autonomia tecnológica sem depender das potências**. A energia nuclear gerou desconfiança e segredo, mas também gerou o CNPq e transformou o maior rival do Brasil num parceiro. A mesma tecnologia, outra escolha.
-
----
-
-**Fonte estudada:** [A bomba atômica brasileira (vídeo no YouTube)](https://www.youtube.com/watch?v=6sIVhAcJFLs). Os detalhes de espionagem são os relatados no vídeo, com base em depoimentos de diplomatas e militares.

@@ -77,7 +77,3 @@ O lixo nuclear junta todos os temas que apareceram nestas onze partes:
 Do núcleo instável ao aviso para o futuro, a pergunta que atravessa tudo é a mesma: **o que fazemos com um poder tão grande?**
 
 [Voltar ao índice da série →]({{ '/radiacao/' | relative_url }})
-
----
-
-**Fonte estudada:** [Como avisar o futuro sobre o lixo nuclear (vídeo no YouTube)](https://www.youtube.com/watch?v=khvgT_phj7A). A mensagem do aviso foi resumida e traduzida livremente.

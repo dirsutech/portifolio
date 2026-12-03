@@ -66,7 +66,3 @@ O medo não é teórico. Houve alarmes falsos de verdade:
 A lógica da dissuasão exige responder a **qualquer** bomba com **todo** o poder. É isso que torna possível que um único míssil acabe com o mundo em uma hora. O vídeo termina com uma pergunta incômoda: se a humanidade sobrevivesse, **o que a impediria de fazer tudo de novo**?
 
 Hoje o mundo tem bem menos armas do que em 1983, cerca de 12 mil ogivas, mas ainda o suficiente para repetir o cenário.
-
----
-
-**Fonte estudada:** [Como seria uma guerra nuclear, minuto a minuto (vídeo no YouTube)](https://www.youtube.com/watch?v=Mi1R5Wt8PEI). O caso Petrov (1983) foi acrescentado por mim; os outros alarmes falsos são citados no vídeo.

@@ -82,7 +82,3 @@ Esse é o número mais discutido do desastre, e vale separar o que foi **contado
 ## A lição
 
 Chernobyl reuniu tudo o que a série mostra: um projeto com defeito conhecido, **regras ignoradas**, pressão hierárquica, **segredo** e gente comum pagando o preço. É uma história política, de engenharia e humana ao mesmo tempo. E a lição que fica é a de sempre: em energia nuclear, **a segurança tem de vir primeiro**, antes do cronograma e antes do orgulho.
-
----
-
-**Fontes:** [Chernobyl, o maior desastre nuclear (vídeo no YouTube)](https://www.youtube.com/watch?v=DiGqjYkRQ6o), a [Organização Mundial da Saúde](https://www.who.int/news-room/questions-and-answers/item/radiation-the-chernobyl-accident) e a [World Nuclear Association](https://www.world-nuclear.org/ukraine-information/chernobyl-accident.aspx).

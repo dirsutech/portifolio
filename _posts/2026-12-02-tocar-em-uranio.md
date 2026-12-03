@@ -60,7 +60,3 @@ O perigo está em outros lugares:
 
 > Resumo da pergunta do título: tocar em urânio natural não é a melhor ideia do mundo, mas está longe de ser fatal. Lavar as mãos é obrigatório, e **nunca** respirar a poeira.
 {: .dica }
-
----
-
-**Fonte estudada:** [O que acontece se você tocar em urânio (vídeo no YouTube)](https://www.youtube.com/watch?v=lOVeFSwPagY).
