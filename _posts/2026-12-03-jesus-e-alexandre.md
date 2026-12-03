@@ -2,7 +2,7 @@
 title: "Alexandre, o helenismo e o mundo de Jesus"
 description: "Jesus conhecia a história de Alexandre, o Grande? O que as fontes dizem sobre o Hanucá, o livro de Daniel e a helenização da Galileia."
 date: 2026-12-03 09:00:00 -0300
-tags: [história, antiguidade, religião]
+tags: [antiguidade, religião, helenismo]
 ---
 
 ## 1. Introdução
