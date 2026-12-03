@@ -20,6 +20,8 @@ layout: default
     {% endif %}
   </header>
 
+  {% if page.series %}{% include series-box.html series=page.series current=page.url %}{% endif %}
+
   <details class="toc" id="toc" hidden>
     <summary>Neste post</summary>
     <ol id="tocList"></ol>
@@ -29,6 +31,23 @@ layout: default
     {{ content }}
   </div>
 
+  {% if page.series %}
+  {%- assign _parts = site.posts | where: "series", page.series | sort: "series_order" -%}
+  {%- for p in _parts -%}{%- if p.url == page.url -%}{%- assign _i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+  {%- assign _prev_i = _i | minus: 1 -%}{%- assign _next_i = _i | plus: 1 -%}
+  <nav class="post__nav" aria-label="Navegação na série">
+    {% if _i > 0 %}{% assign _p = _parts[_prev_i] %}
+    <a href="{{ _p.url | relative_url }}" class="post__nav-link">
+      <small>← Parte anterior</small><span>{{ _p.title }}</span>
+    </a>
+    {% else %}<span></span>{% endif %}
+    {% if _next_i < _parts.size %}{% assign _n = _parts[_next_i] %}
+    <a href="{{ _n.url | relative_url }}" class="post__nav-link post__nav-link--next">
+      <small>Próxima parte →</small><span>{{ _n.title }}</span>
+    </a>
+    {% endif %}
+  </nav>
+  {% else %}
   <nav class="post__nav" aria-label="Navegação entre posts">
     {% if page.previous %}
     <a href="{{ page.previous.url | relative_url }}" class="post__nav-link">
@@ -41,4 +60,5 @@ layout: default
     </a>
     {% endif %}
   </nav>
+  {% endif %}
 </article>

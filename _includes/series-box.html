@@ -1,0 +1,18 @@
+{%- assign _serie = site.data.series[include.series] -%}
+{%- assign _parts = site.posts | where: "series", include.series | sort: "series_order" -%}
+{%- if _serie and _parts.size > 0 -%}
+<aside class="series-box">
+  <p class="series-box__head">
+    <span>{{ _serie.emoji }} Série</span>
+    <a href="{{ _serie.url | relative_url }}">{{ _serie.title }}</a>
+  </p>
+  <ol class="series-box__list">
+    {%- for p in _parts -%}
+    <li{% if p.url == include.current %} class="is-current"{% endif %}>
+      {%- if p.url == include.current -%}<span>{{ p.title }}</span>
+      {%- else -%}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ol>
+</aside>
+{%- endif -%}

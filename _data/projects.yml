@@ -5,6 +5,17 @@
 #  post: link para um post do blog sobre o projeto (opcional)
 # ============================================================
 
+- title: "Série: Radiação e a era atômica"
+  description: Estudo em 11 partes que mistura física e história, de por que um núcleo é instável até Chernobyl, Goiânia e o programa nuclear brasileiro.
+  tags: [Pesquisa, Física, História]
+  category: Estudos
+  emoji: "☢️"
+  color: "#22d3ee"
+  demo: ""
+  code: ""
+  post: "/radiacao/"
+  featured: true
+
 - title: Projeto Um
   description: Aplicação web responsiva com foco em performance e acessibilidade.
   tags: [HTML, CSS, JavaScript]

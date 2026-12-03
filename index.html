@@ -14,6 +14,23 @@ layout: default
   <div class="hero__glow" aria-hidden="true"></div>
 </section>
 
+{% assign s = site.data.series.radiacao %}
+{% if s %}
+<section class="section" style="padding-bottom:0">
+  <div class="container">
+    <a href="{{ s.url | relative_url }}" class="feature">
+      <span class="feature__emoji" aria-hidden="true">{{ s.emoji }}</span>
+      <span>
+        <span class="feature__kicker">Série em destaque</span>
+        <span class="feature__title" style="display:block">{{ s.title }}</span>
+        <span class="feature__desc">{{ s.description }}</span>
+      </span>
+      <span class="btn btn--primary">Começar a ler</span>
+    </a>
+  </div>
+</section>
+{% endif %}
+
 <section class="section">
   <div class="container">
     <div class="section__head">

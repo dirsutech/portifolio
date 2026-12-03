@@ -4,14 +4,14 @@
 #  Apague todas as linhas para esconder a seção.
 # ============================================================
 
-- topico: JavaScript moderno
+- topico: Radiação e física nuclear
+  status: Concluído
+
+- topico: História da era atômica
+  status: Concluído
+
+- topico: Programa nuclear brasileiro
   status: Estudando
 
-- topico: Git e GitHub
-  status: Concluído
-
-- topico: CSS Grid e Flexbox
-  status: Concluído
-
-- topico: Banco de dados e SQL
+- topico: Medicina nuclear e radioterapia
   status: Na fila

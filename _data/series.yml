@@ -1,0 +1,10 @@
+# ============================================================
+#  Séries de posts. Para colocar um post numa série, use no
+#  cabeçalho do post:  series: radiacao   e   series_order: 1
+# ============================================================
+
+radiacao:
+  title: "Radiação e a era atômica"
+  url: /radiacao/
+  emoji: "☢️"
+  description: "Da física do núcleo aos desastres, bombas e segredos da era nuclear, em 11 partes."
