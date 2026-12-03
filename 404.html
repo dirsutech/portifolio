@@ -1,18 +1,13 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>404 — Página não encontrada</title>
-  <link rel="stylesheet" href="/style.css" />
-</head>
-<body>
-  <main class="hero">
-    <div class="container hero__inner" style="text-align:center">
-      <h1 class="hero__title">404</h1>
-      <p class="hero__text" style="margin-inline:auto">Ops! Essa página não existe.</p>
-      <a href="/" class="btn btn--primary">Voltar ao início</a>
-    </div>
-  </main>
-</body>
-</html>
+---
+layout: default
+title: Página não encontrada
+permalink: /404.html
+sitemap: false
+---
+<section class="hero hero--small">
+  <div class="container hero__inner" style="text-align:center">
+    <h1 class="hero__title">404</h1>
+    <p class="hero__text" style="margin-inline:auto">Ops! Essa página não existe (ou mudou de lugar).</p>
+    <a href="{{ '/' | relative_url }}" class="btn btn--primary">Voltar ao início</a>
+  </div>
+</section>

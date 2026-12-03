@@ -1,0 +1,50 @@
+# ============================================================
+#  Seus projetos. Copie um bloco para adicionar outro.
+#  Campos vazios ("") não aparecem no site.
+#  featured: true  -> aparece na página inicial (até 3)
+#  post: link para um post do blog sobre o projeto (opcional)
+# ============================================================
+
+- title: Projeto Um
+  description: Aplicação web responsiva com foco em performance e acessibilidade.
+  tags: [HTML, CSS, JavaScript]
+  category: Web
+  emoji: "🌐"
+  color: "#7c5cff"
+  demo: ""
+  code: ""
+  post: ""
+  featured: true
+
+- title: Projeto Dois
+  description: Dashboard interativo que consome uma API REST e exibe gráficos.
+  tags: [JavaScript, API]
+  category: Web
+  emoji: "📊"
+  color: "#22d3ee"
+  demo: ""
+  code: ""
+  post: ""
+  featured: true
+
+- title: Projeto Três
+  description: Script que automatiza uma tarefa repetitiva do dia a dia.
+  tags: [Python]
+  category: Automação
+  emoji: "⚙️"
+  color: "#10b981"
+  demo: ""
+  code: ""
+  post: ""
+  featured: true
+
+- title: Projeto Quatro
+  description: Protótipo de interface criado para estudar UI/UX.
+  tags: [Figma, UI/UX]
+  category: Design
+  emoji: "🎨"
+  color: "#f59e0b"
+  demo: ""
+  code: ""
+  post: ""
+  featured: false

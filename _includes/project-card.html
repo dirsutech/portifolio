@@ -1,0 +1,18 @@
+{%- assign p = include.project -%}
+<article class="card" data-category="{{ p.category | downcase }}">
+  <div class="card__thumb" style="--c: {{ p.color | default: '#7c5cff' }}">{{ p.emoji }}</div>
+  <div class="card__body">
+    <h3 class="card__title">{{ p.title }}</h3>
+    <p class="card__desc">{{ p.description }}</p>
+    {% if p.tags %}
+    <div class="card__tags">{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}</div>
+    {% endif %}
+    {% if p.demo != blank or p.code != blank or p.post != blank %}
+    <div class="card__links">
+      {% if p.demo != blank %}<a href="{{ p.demo }}" target="_blank" rel="noopener">Ver demo →</a>{% endif %}
+      {% if p.code != blank %}<a href="{{ p.code }}" target="_blank" rel="noopener">Código</a>{% endif %}
+      {% if p.post != blank %}<a href="{{ p.post | relative_url }}">Ler sobre</a>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</article>

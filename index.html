@@ -1,119 +1,64 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Seu Nome — Portfólio</title>
-  <meta name="description" content="Portfólio pessoal: projetos, habilidades e contato." />
-  <meta name="theme-color" content="#0f1115" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="nav" id="nav">
-    <div class="container nav__inner">
-      <a href="#inicio" class="nav__logo">SN<span>.</span></a>
-      <nav>
-        <ul class="nav__links" id="navLinks">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#habilidades">Habilidades</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
-      </nav>
-      <div class="nav__actions">
-        <button class="icon-btn" id="themeToggle" aria-label="Alternar tema">◐</button>
-        <button class="icon-btn nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
-      </div>
+---
+layout: default
+---
+<section class="hero">
+  <div class="container hero__inner">
+    <p class="eyebrow">Blog de estudos &amp; portfólio</p>
+    <h1 class="hero__title">{{ site.tagline }}</h1>
+    <p class="hero__text">{{ site.description }}</p>
+    <div class="hero__cta">
+      <a href="{{ '/blog/' | relative_url }}" class="btn btn--primary">Ler o blog</a>
+      <a href="{{ '/projetos/' | relative_url }}" class="btn btn--ghost">Ver projetos</a>
     </div>
-  </header>
+  </div>
+  <div class="hero__glow" aria-hidden="true"></div>
+</section>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="container hero__inner">
-        <p class="eyebrow reveal">Olá, eu sou</p>
-        <h1 class="hero__title reveal">Seu Nome</h1>
-        <p class="hero__role reveal">Desenvolvedor <span id="typed" class="typed"></span><span class="cursor">|</span></p>
-        <p class="hero__text reveal">Crio experiências digitais simples, rápidas e bonitas. Este é um espaço para mostrar meus projetos e o que estou construindo.</p>
-        <div class="hero__cta reveal">
-          <a href="#projetos" class="btn btn--primary">Ver projetos</a>
-          <a href="#contato" class="btn btn--ghost">Fale comigo</a>
-        </div>
-      </div>
-      <div class="hero__glow" aria-hidden="true"></div>
-    </section>
-
-    <section class="section" id="sobre">
-      <div class="container about">
-        <div class="about__avatar reveal" aria-hidden="true">SN</div>
-        <div class="reveal">
-          <h2 class="section__title">Sobre mim</h2>
-          <p>Sou apaixonado por tecnologia e por resolver problemas com código. Gosto de transformar ideias em produtos funcionais, com atenção a detalhes, performance e usabilidade.</p>
-          <p>Atualmente estou focado em desenvolvimento web e sempre aprendendo algo novo.</p>
-          <ul class="stats">
-            <li><strong data-count="3">0</strong><span>anos de experiência</span></li>
-            <li><strong data-count="20">0</strong><span>projetos concluídos</span></li>
-            <li><strong data-count="10">0</strong><span>tecnologias</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="habilidades">
-      <div class="container">
-        <h2 class="section__title reveal">Habilidades</h2>
-        <div class="skills">
-          <span class="chip reveal">HTML</span>
-          <span class="chip reveal">CSS</span>
-          <span class="chip reveal">JavaScript</span>
-          <span class="chip reveal">TypeScript</span>
-          <span class="chip reveal">React</span>
-          <span class="chip reveal">Node.js</span>
-          <span class="chip reveal">Python</span>
-          <span class="chip reveal">SQL</span>
-          <span class="chip reveal">Git</span>
-          <span class="chip reveal">Figma</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projetos">
-      <div class="container">
-        <h2 class="section__title reveal">Projetos</h2>
-        <div class="filters reveal" role="tablist">
-          <button class="filter is-active" data-filter="all">Todos</button>
-          <button class="filter" data-filter="web">Web</button>
-          <button class="filter" data-filter="app">App</button>
-          <button class="filter" data-filter="design">Design</button>
-        </div>
-        <div class="projects" id="projects"></div>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="contato">
-      <div class="container contact reveal">
-        <h2 class="section__title">Vamos conversar?</h2>
-        <p>Estou aberto a novas oportunidades, freelas e parcerias.</p>
-        <a href="mailto:seuemail@exemplo.com" class="btn btn--primary btn--lg">seuemail@exemplo.com</a>
-        <ul class="socials">
-          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Seu Nome. Feito com HTML, CSS e JS.</p>
-      <a href="#inicio" class="to-top" aria-label="Voltar ao topo">↑</a>
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">Posts recentes</h2>
+      <a href="{{ '/blog/' | relative_url }}" class="link-arrow">Ver todos →</a>
     </div>
-  </footer>
+    {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts limit: 5 %}
+        {% include post-item.html post=post %}
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">Nenhum post ainda. Em breve!</p>
+    {% endif %}
+  </div>
+</section>
 
-  <script src="script.js"></script>
-</body>
-</html>
+{% if site.data.estudando %}
+<section class="section section--alt">
+  <div class="container">
+    <h2 class="section__title">O que estou estudando</h2>
+    <ul class="studying">
+      {% for item in site.data.estudando %}
+      <li class="studying__item">
+        <span class="studying__topic">{{ item.topico }}</span>
+        <span class="status status--{{ item.status | slugify: "latin" }}">{{ item.status }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">Projetos em destaque</h2>
+      <a href="{{ '/projetos/' | relative_url }}" class="link-arrow">Ver todos →</a>
+    </div>
+    <div class="projects">
+      {% assign featured = site.data.projects | where: "featured", true %}
+      {% for project in featured limit: 3 %}
+        {% include project-card.html project=project %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

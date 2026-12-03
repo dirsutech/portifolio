@@ -1,0 +1,17 @@
+# ============================================================
+#  "O que estou estudando" (aparece na página inicial)
+#  status: Estudando | Na fila | Concluído
+#  Apague todas as linhas para esconder a seção.
+# ============================================================
+
+- topico: JavaScript moderno
+  status: Estudando
+
+- topico: Git e GitHub
+  status: Concluído
+
+- topico: CSS Grid e Flexbox
+  status: Concluído
+
+- topico: Banco de dados e SQL
+  status: Na fila

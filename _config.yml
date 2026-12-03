@@ -1,0 +1,46 @@
+# ============================================================
+#  Configuração do site — edite à vontade
+# ============================================================
+title: "Caderno Dev"
+tagline: "Aprendendo em público."
+description: "Anotações do que estou estudando, explicadas do jeito que eu entendi, e os projetos que construí no caminho."
+lang: pt-BR
+timezone: America/Sao_Paulo
+
+# Seu domínio (ex.: "https://meudominio.com"). Deixe baseurl vazio com domínio próprio.
+url: "https://dirsu.tech"
+baseurl: ""
+
+# Links dos posts: /blog/2026/12/nome-do-post/
+permalink: /blog/:year/:month/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

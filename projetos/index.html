@@ -1,0 +1,23 @@
+---
+layout: default
+title: Projetos
+description: Projetos que construí enquanto estudava.
+---
+<div class="container page">
+  <header class="page__header">
+    <h1 class="page__title">Projetos</h1>
+    <p class="page__lead">Coisas que construí para praticar o que aprendi.</p>
+  </header>
+
+  {% assign cats = site.data.projects | map: "category" | uniq %}
+  <div class="filters" id="projectFilters">
+    <button class="filter is-active" data-filter="all">Todos</button>
+    {% for c in cats %}<button class="filter" data-filter="{{ c | downcase }}">{{ c }}</button>{% endfor %}
+  </div>
+
+  <div class="projects" id="projects">
+    {% for project in site.data.projects %}
+      {% include project-card.html project=project %}
+    {% endfor %}
+  </div>
+</div>
