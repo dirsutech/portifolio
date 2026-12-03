@@ -7,80 +7,69 @@ series: radiacao
 series_order: 5
 ---
 
-Em 1932, ninguém sabia que era possível partir um átomo. Em 1945, duas cidades foram destruídas com essa ideia. O caminho entre as duas datas é uma das histórias mais rápidas e mais pesadas da ciência, cheia de gênios, acasos, refugiados e dúvidas morais.
+Em menos de sete anos, entre a descoberta da fissão nuclear, no fim de 1938, e a explosão de Nagasaki, em agosto de 1945, a física nuclear passou de curiosidade de laboratório a arma capaz de destruir uma cidade. O Projeto Manhattan foi o maior empreendimento científico e industrial da história até então: empregou, no auge, mais de 125 mil pessoas, custou cerca de 2 bilhões de dólares da época e construiu cidades inteiras do zero. Este texto aborda a cronologia científica, a organização industrial, o desenho das bombas, a espionagem, o teste Trinity e o debate sobre o uso das armas no Japão.
 
-## Parte 1: a física (1932 a 1939)
+## Da descoberta do nêutron à fissão
 
-- **1932:** James Chadwick descobre o **nêutron**. Sem carga elétrica, ele entra no núcleo sem ser repelido: é a ferramenta perfeita para mexer em átomos.
-- **1933:** o físico húngaro **Leó Szilárd**, esperando um sinal abrir numa rua de Londres, imagina a **reação em cadeia**: um elemento que, atingido por um nêutron, soltasse dois, liberando energia em cascata. O núcleo guarda pelo menos 10 mil vezes mais energia do que as reações químicas. Ernest Rutherford, o maior físico nuclear da época, achava a ideia de extrair essa energia uma loucura, e por anos ninguém levou Szilárd a sério.
-- **Janeiro de 1934:** na França, Irène e Frédéric Joliot-Curie mostram que bombardear núcleos cria elementos radioativos artificiais.
-- **Maio de 1934:** em Roma, **Enrico Fermi** bombardeia urânio com nêutrons. A química alemã **Ida Noddack** sugere que o urânio pode ter se partido, mas ninguém dá atenção.
-- **Outubro de 1934:** a equipe de Fermi nota algo estranho: os experimentos feitos numa **mesa de madeira** davam mais radiação do que numa **mesa de mármore**. Testando com parafina, descobrem que o hidrogênio desacelera os nêutrons, e **nêutrons lentos** provocam muito mais reações. Fermi chamou o resultado de "magia negra".
-- **1936:** Niels Bohr propõe o **modelo da gota líquida**, em que o núcleo se comporta como uma gota que vibra e se deforma. Ironia: o próprio Bohr achava a fissão impossível.
-- **Dezembro de 1938:** em Berlim, Otto Hahn e Fritz Strassmann encontram bário depois de bombardear urânio. **Lise Meitner**, física judia que tinha acabado de fugir do nazismo, e seu sobrinho **Otto Frisch** explicam, usando justamente o modelo de Bohr: o núcleo **se partiu ao meio**. Nasce a palavra **fissão**.
+James Chadwick descobriu o nêutron em 1932, em Cambridge. Por não ter carga elétrica, a partícula podia se aproximar de um núcleo sem ser repelida, o que a tornou a ferramenta ideal para provocar reações nucleares. Em setembro de 1933, em Londres, Leo Szilárd concebeu a ideia de uma reação em cadeia sustentada por nêutrons e chegou a patenteá-la em 1934, cedendo a patente ao Almirantado britânico para mantê-la em segredo. Faltava, porém, um elemento que liberasse mais de um nêutron por reação.
 
-Enquanto isso, a Europa expulsava seus cérebros. Einstein, Szilárd, Wigner, Teller e von Neumann foram para os Estados Unidos. Szilárd, inspirado no livro *O Mundo Libertado*, de H. G. Wells, chegou a registrar patentes de reação em cadeia para tentar controlar o uso dela.
+Em Roma, a equipe de Enrico Fermi bombardeou dezenas de elementos com nêutrons em 1934 e, em outubro daquele ano, descobriu que nêutrons desacelerados por parafina ou água eram muito mais eficazes. Ao bombardear urânio, o grupo achou que tinha criado elementos mais pesados. A química Ida Noddack sugeriu que o núcleo poderia ter se partido, mas a ideia foi ignorada. Em dezembro de 1938, em Berlim, Otto Hahn e Fritz Strassmann identificaram bário, um elemento com cerca de metade da massa do urânio, entre os produtos do bombardeio. Lise Meitner, que tinha fugido da Alemanha nazista meses antes por ser de origem judaica, e seu sobrinho Otto Frisch explicaram o resultado com o modelo da gota líquida: o núcleo de urânio se deforma e se divide em dois, liberando cerca de 200 milhões de elétrons-volt. Frisch emprestou da biologia o termo "fissão". O artigo saiu na Nature em fevereiro de 1939, e Hahn recebeu sozinho o Nobel de Química de 1944, uma omissão que hoje é vista como injustiça com Meitner.
 
-Em **fevereiro de 1939**, na Conferência de Física Teórica de Washington, a fissão virou o assunto. Fermi mostrou que o urânio, ao se partir, solta nêutrons. Bohr percebeu que só o **urânio-235** (0,7% do urânio natural) reagiria aos nêutrons lentos e disse que uma bomba só seria possível se os Estados Unidos virassem "uma fábrica gigante". Em uma semana, Oppenheimer já desenhava no quadro uma bomba primitiva.
+Niels Bohr levou a notícia aos Estados Unidos em janeiro de 1939. Em poucas semanas, vários laboratórios confirmaram a fissão e mediram a emissão de dois a três nêutrons por evento. Bohr e John Wheeler mostraram, em artigo publicado em setembro de 1939, que o isótopo raro urânio-235, e não o abundante urânio-238, era o responsável pela fissão com nêutrons lentos. Isso significava que uma bomba exigiria separar o U-235, uma tarefa industrial gigantesca, já que os dois isótopos são quimicamente idênticos.
 
-## Parte 2: a política (1939 a 1942)
+## Da carta de Einstein à decisão de construir a bomba
 
-Szilárd queria manter os resultados em segredo, para os nazistas não se beneficiarem. Fermi recusou. Em abril de 1939, a Alemanha tentou comprar urânio da Bélgica.
+Preocupados com a possibilidade de uma bomba alemã, Szilárd, Eugene Wigner e Edward Teller, húngaros refugiados, convenceram Albert Einstein a assinar uma carta ao presidente Franklin Roosevelt, datada de 2 de agosto de 1939. O economista Alexander Sachs só conseguiu entregá-la em 11 de outubro. Roosevelt criou o Comitê Consultivo do Urânio, chefiado por Lyman Briggs, que avançou devagar e com orçamento mínimo.
 
-Três húngaros (Szilárd, Wigner e Teller, a "conspiração húngara") decidiram agir. Em **16 de julho de 1939**, Szilárd e Wigner visitaram **Albert Einstein** em Long Island, e o físico mais famoso do mundo assinou uma carta ao presidente **Franklin Roosevelt**. Em 1º de setembro, a Alemanha invadiu a Polônia. O economista Alexander Sachs só conseguiu falar com Roosevelt em **11 de outubro de 1939**.
+O impulso decisivo veio do Reino Unido. Em março de 1940, Otto Frisch e Rudolf Peierls, em Birmingham, calcularam que a massa crítica de U-235 puro seria de quilos, e não de toneladas, como se pensava. O Comitê MAUD britânico concluiu em julho de 1941 que a bomba era viável antes do fim da guerra. Mark Oliphant viajou aos EUA em agosto de 1941 para pressionar os americanos, e Vannevar Bush e James Conant levaram o relatório a Roosevelt, que aprovou a pesquisa ampliada em 9 de outubro de 1941. O ataque japonês a Pearl Harbor, em 7 de dezembro, trouxe os EUA para a guerra e eliminou as dúvidas sobre o orçamento.
 
-A resposta foi lenta. O Comitê do Urânio, chefiado por Lyman Briggs, recusou até os 100 mil dólares que Fermi e Szilárd pediram para montar um reator. Dois caminhos surgiram: enriquecer **urânio-235** ou produzir **plutônio**, o elemento 94, estudado por Glenn Seaborg.
+## A indústria da bomba
 
-Em **1941**, os britânicos, que estavam mais avançados, passaram suas pesquisas e informações de espionagem sobre o programa alemão. Os americanos concluíram que estavam atrás. Vannevar Bush assumiu o comando científico, ligado direto ao presidente. Em **7 de dezembro de 1941**, o Japão atacou **Pearl Harbor**, os Estados Unidos entraram na guerra e o dinheiro apareceu.
+Em agosto de 1942, o programa passou ao Corpo de Engenheiros do Exército como Distrito de Engenharia de Manhattan, e em setembro o general Leslie Groves, que tinha acabado de supervisionar a construção do Pentágono, assumiu a direção. Groves comprou terras no Tennessee para Oak Ridge, onde foram construídas três usinas de separação de isótopos: a Y-12, com separadores eletromagnéticos chamados calutrons (que usaram cerca de 14 mil toneladas de prata emprestadas do Tesouro americano nas bobinas); a K-25, de difusão gasosa, então o maior edifício do mundo; e a S-50, de difusão térmica. Em Hanford, no estado de Washington, ergueram-se reatores de produção de plutônio e usinas de separação química. O Reator B, o primeiro reator de grande porte do mundo, entrou em operação em setembro de 1944.
 
-## Parte 3: um projeto do tamanho de um país (1942 a 1945)
+## Chicago Pile-1: a primeira reação em cadeia controlada
 
-Em 1942 nasce o **Projeto Manhattan**, sob o comando do general **Leslie Groves**. Ele odiou a missão, mas era tão eficiente quanto difícil: comprou 21 mil hectares em Oak Ridge na primeira semana. No auge, o projeto empregou cerca de **130 mil pessoas**, e a maioria não sabia o que estava construindo.
+Na Universidade de Chicago, sob as arquibancadas do estádio Stagg Field, a equipe de Fermi empilhou cerca de 360 toneladas de grafite, 5 toneladas de urânio metálico e cerca de 45 toneladas de óxido de urânio. Em 2 de dezembro de 1942, às 15h25, a pilha atingiu a criticalidade e funcionou por cerca de quatro minutos e meio com potência de apenas meio watt, antes de ser desligada com barras de cádmio. Arthur Compton avisou Conant por telefone com uma frase em código: o navegador italiano tinha chegado ao Novo Mundo. Wigner trouxe uma garrafa de Chianti, e os presentes assinaram o rótulo.
 
-| Lugar | Função |
-| --- | --- |
-| **Chicago** | primeiro reator nuclear do mundo |
-| **Oak Ridge** (Tennessee) | fábricas gigantes para enriquecer **urânio-235** |
-| **Hanford** (Washington) | reatores para produzir **plutônio-239** |
-| **Los Alamos** (Novo México) | o laboratório secreto onde a bomba foi projetada |
+## Los Alamos e o desenho das bombas
 
-### Chicago Pile-1
+Em 1943, Groves escolheu J. Robert Oppenheimer para dirigir o laboratório secreto de Los Alamos, num planalto do Novo México. A escolha surpreendeu: Oppenheimer não tinha Nobel nem experiência administrativa e tinha ligações com a esquerda. Mas se revelou um diretor capaz de entender todos os problemas técnicos e de manter juntos alguns dos maiores físicos do mundo. As palestras introdutórias de Robert Serber aos recém-chegados, publicadas depois como The Los Alamos Primer, resumiam o que se sabia sobre a física da bomba.
 
-Era uma pilha de tijolos de grafite com urânio e barras de cádmio, montada numa quadra sob a arquibancada de um estádio da Universidade de Chicago. Em **2 de dezembro de 1942**, Fermi retirou as barras e a pilha alcançou a **primeira reação em cadeia controlada da história**, mantida por mais de quatro minutos e meio. A cada 10 mil nêutrons de uma geração, nasciam cerca de 10.006 na seguinte: o suficiente para a reação crescer sozinha.
+A bomba de urânio usou o método do canhão: um projétil de U-235 era disparado contra um alvo do mesmo material, formando uma massa supercrítica. O desenho era tão confiável que não foi testado antes de Hiroshima. A Little Boy levava cerca de 64 kg de urânio enriquecido a cerca de 80%, dos quais pouco mais de 1% fissionou, liberando cerca de 15 quilotons.
 
-Szilárd apertou a mão de Fermi e disse que aquele seria lembrado como **um dia escuro na história da humanidade**.
+Com o plutônio, o método do canhão não funcionava. Em 1944, Emilio Segrè mostrou que o plutônio feito em reatores continha plutônio-240, que sofre fissão espontânea e emite nêutrons demais: a reação começaria antes da hora e a bomba "chiaria" em vez de explodir. O projeto de canhão de plutônio, chamado Thin Man, foi abandonado em julho de 1944. A saída foi a implosão, ideia defendida por Seth Neddermeyer: uma esfera subcrítica de plutônio cercada de explosivos que, detonados ao mesmo tempo, comprimem o metal até a supercriticalidade. Para que a onda de choque fosse esférica, George Kistiakowsky desenvolveu lentes explosivas, combinando explosivos de velocidades diferentes, com cálculos de John von Neumann. No centro, um iniciador de polônio e berílio liberava nêutrons no instante exato. O núcleo da Fat Man tinha 6,2 kg de plutônio.
 
-### Los Alamos
+## Espionagem
 
-A partir de abril de 1943, cientistas foram levados a um planalto isolado no deserto do Novo México. Groves escolheu **J. Robert Oppenheimer** para dirigir o laboratório, mesmo sem Nobel e com simpatias de esquerda que preocupavam a segurança, porque "ele é um gênio de verdade". Teller e Bethe o descreveram depois como um diretor quase perfeito, embora dividido moralmente e vigiado como possível espião.
+O segredo não resistiu. O físico Klaus Fuchs, da missão britânica em Los Alamos, passou aos soviéticos detalhes do desenho de implosão; o jovem físico Theodore Hall e o maquinista David Greenglass também forneceram informações. As investigações posteriores levaram à condenação e execução de Julius e Ethel Rosenberg, em 1953. A primeira bomba soviética, testada em 29 de agosto de 1949, era uma cópia próxima da Fat Man.
 
-Dois desenhos de bomba:
+## O teste Trinity
 
-1. **Tipo canhão (urânio):** uma "bala" de urânio-235 é disparada a mais de 1.000 m/s contra o resto do material, formando de repente uma massa supercrítica. Era tão confiável que **nunca foi testada**: a primeira vez que funcionou foi sobre Hiroshima. Virou a **Little Boy**.
-2. **Implosão (plutônio):** o plutônio dos reatores reagiria cedo demais num canhão. A solução foi cercar uma esfera de uns 6 kg de plutônio com explosivos que a **comprimem** por igual, de todos os lados ao mesmo tempo. Era dificílimo: George Kistiakowsky e John von Neumann projetaram **lentes de explosão**, mais de mil versões foram testadas, e a divisão de implosão chegou a 1.200 pessoas, um quinto de Los Alamos. Virou a **Fat Man**.
+O primeiro teste nuclear ocorreu em 16 de julho de 1945, às 5h29min45s, no deserto Jornada del Muerto, no Novo México. O dispositivo, chamado Gadget, estava no alto de uma torre de aço de 30 metros. Os cientistas fizeram um bolão sobre a potência; Oppenheimer apostou em 300 toneladas de TNT, e I. I. Rabi, que chegou tarde e pegou o palpite que sobrou, ganhou com 18 mil toneladas. Fermi estimou a potência na hora, jogando pedaços de papel e observando o deslocamento pela onda de choque, e chegou a cerca de 10 quilotons.
 
-Nem todos estavam tranquilos. Szilárd tentou criar um comitê de cientistas para opinar sobre o uso da bomba, e o exército pensou em prendê-lo. Bohr, que chegou a Los Alamos admitindo que os EUA "viraram mesmo uma fábrica", propôs contar aos soviéticos e criar um controle internacional. Churchill derrubou a ideia.
+A estimativa oficial foi de 18,6 quilotons em 1945 e de 21 quilotons a partir dos anos 1960. Em 2021, uma equipe de Los Alamos reanalisou amostras de trinitita, o vidro verde formado pela areia fundida, e chegou a 24,8 quilotons, com margem de 2 quilotons. A frase do Bhagavad Gita, "agora me tornei a Morte, destruidora de mundos", foi relembrada por Oppenheimer numa entrevista de 1965; o diretor do teste, Kenneth Bainbridge, teria dito na hora algo bem menos poético, que agora todos eram uns filhos da mãe. A precipitação radioativa caiu sobre comunidades vizinhas, cujos moradores não foram avisados nem evacuados e por décadas ficaram fora dos programas de compensação.
 
-## Trinity: 16 de julho de 1945
+## Hiroshima, Nagasaki e o debate sobre o uso
 
-No deserto chamado **Jornada del Muerto**, uma bomba de implosão foi içada numa torre de 30 metros. Os cientistas fizeram um bolão sobre a potência, e Oppenheimer apostou baixo, como quem duvidava. Depois de uma madrugada de chuva, a detonação aconteceu às **5h29min45s**.
+Nem todos os cientistas concordavam com o uso da bomba contra cidades. Em junho de 1945, o Relatório Franck, de um grupo de Chicago, recomendou uma demonstração em área desabitada; em julho, Szilárd fez circular uma petição ao presidente, assinada por cerca de 70 cientistas, que nunca chegou a Truman. Um comitê científico formado por Oppenheimer, Fermi, Compton e Lawrence concluiu que não via alternativa aceitável ao uso militar direto.
 
-A energia foi equivalente a cerca de **20 a 25 mil toneladas de TNT**. As reações ficaram famosas: Isidor Rabi disse que "uma coisa nova tinha nascido"; Emilio Segrè achou, por um instante, que a atmosfera tinha pegado fogo. Oppenheimer contaria depois que lembrou de um verso do texto hindu *Bhagavad Gita*: "agora me tornei a Morte, destruidora de mundos".
+A Little Boy foi lançada sobre Hiroshima em 6 de agosto de 1945, e a Fat Man sobre Nagasaki em 9 de agosto. As estimativas de mortos até o fim de 1945 vão de cerca de 90 mil a 166 mil em Hiroshima e de 60 mil a 80 mil em Nagasaki. A União Soviética declarou guerra ao Japão em 8 de agosto, e o imperador anunciou a rendição em 15 de agosto. Historiadores debatem até hoje o peso relativo das bombas e da entrada soviética na decisão japonesa, e se havia alternativas, como modificar a exigência de rendição incondicional ou aguardar o efeito da declaração soviética.
 
-## Hiroshima e Nagasaki
+## Depois de 1945
 
-- **6 de agosto de 1945:** a Little Boy destrói **Hiroshima**.
-- **9 de agosto de 1945:** a Fat Man destrói **Nagasaki**.
+Oppenheimer passou a defender o controle internacional da energia atômica e se opôs ao programa da bomba de hidrogênio. Em 1954, em pleno macarthismo, uma audiência da Comissão de Energia Atômica revogou sua autorização de segurança, com depoimento desfavorável de Teller. Em 2022, o Departamento de Energia anulou a decisão, reconhecendo que o processo tinha sido falho. A ideia de Bohr de transparência internacional reapareceu no Plano Baruch, apresentado à ONU em 1946, mas a desconfiança entre EUA e URSS impediu um acordo, e a corrida armamentista que se seguiu chegou a cerca de 70 mil ogivas no mundo em meados dos anos 1980.
 
-Até o fim de 1945, as mortes somaram algo entre 110 mil e mais de 200 mil pessoas, conforme a estimativa. O Japão se rendeu dias depois. Um terceiro núcleo de plutônio já estava pronto, e ele é o assunto da próxima parte.
+## Referências
 
-## A paz pelo medo
-
-A bomba trouxe uma paz baseada no **medo**: nenhuma grande potência poderia atacar outra sem ser destruída também. Essa lógica, a **dissuasão**, nasceu aqui e governa o mundo até hoje (parte 10).
-
-> O vídeo estudado termina com uma imagem: a tecnologia é como uma **planta venenosa**. A mesma planta pode virar remédio ou veneno. O uso é responsabilidade humana. E lembra que a mesma física também é **energia limpa**, que parte do mundo abandonou por medo.
-{: .nota }
-
----
-
-**Fonte estudada:** [Como foi feita a primeira bomba atômica (vídeo no YouTube)](https://www.youtube.com/watch?v=6fsuiVHtEfc), um documentário longo. Números de vítimas e de potência variam entre fontes e foram arredondados.
+- RHODES, Richard. The Making of the Atomic Bomb. Nova York: Simon & Schuster, 1986.
+- BIRD, Kai; SHERWIN, Martin J. Oppenheimer: o triunfo e a tragédia do Prometeu americano. Rio de Janeiro: Intrínseca, 2023.
+- HODDESON, Lillian et al. Critical Assembly: A Technical History of Los Alamos during the Oppenheimer Years, 1943-1945. Cambridge: Cambridge University Press, 1993.
+- SERBER, Robert. The Los Alamos Primer: The First Lectures on How to Build an Atomic Bomb. Berkeley: University of California Press, 1992.
+- GROVES, Leslie R. Now It Can Be Told: The Story of the Manhattan Project. Nova York: Harper, 1962.
+- HEWLETT, Richard G.; ANDERSON, Oscar E. The New World, 1939-1946. A History of the United States Atomic Energy Commission, v. 1. University Park: Pennsylvania State University Press, 1962.
+- HAHN, O.; STRASSMANN, F. Über den Nachweis und das Verhalten der bei der Bestrahlung des Urans mittels Neutronen entstehenden Erdalkalimetalle. Naturwissenschaften, v. 27, p. 11-15, 1939.
+- MEITNER, Lise; FRISCH, O. R. Disintegration of uranium by neutrons: a new type of nuclear reaction. Nature, v. 143, p. 239-240, 1939.
+- BOHR, Niels; WHEELER, John A. The mechanism of nuclear fission. Physical Review, v. 56, p. 426-450, 1939.
+- SELBY, Hugh D. et al. A New Yield Assessment for the Trinity Nuclear Test, 75 Years Later. Nuclear Technology, v. 207, supl. 1, p. S321-S325, 2021.
+- WELLERSTEIN, Alex. Restricted Data: The History of Nuclear Secrecy in the United States. Chicago: University of Chicago Press, 2021.
+- NATIONAL SECURITY ARCHIVE. The First Atomic Explosion, 16 July 1945. Briefing book, 2024. Disponível em: <https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2024-07-16/first-atomic-explosion-16-july-1945>. Acesso em: 3 dez. 2026.

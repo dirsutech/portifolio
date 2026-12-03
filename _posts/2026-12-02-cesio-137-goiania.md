@@ -10,6 +10,7 @@ series_order: 8
 Chernobyl foi um acidente de usina. O de Goiânia, em **setembro de 1987**, não teve reator, nem explosão, nem bomba. Teve uma máquina de radioterapia esquecida num prédio abandonado, e isso bastou para virar um dos piores acidentes radiológicos do mundo.
 
 > Este post não veio dos vídeos estudados: eles só citam Goiânia de passagem, na linha do tempo. Como é a nossa história, pesquisei à parte.
+
 {: .nota }
 
 ## A máquina esquecida
@@ -21,10 +22,15 @@ O césio-137 emite **radiação beta e gama** e tem meia-vida de **30 anos** (ve
 ## Como se espalhou
 
 1. **13 de setembro de 1987:** dois catadores entram no prédio, retiram a peça pesada do aparelho e a levam para casa para vender como sucata.
+
 2. Nos dias seguintes eles **abrem a cápsula** e passam mal. Os sintomas (enjoo, vômito, queimaduras) são confundidos com intoxicação alimentar.
+
 3. A peça é vendida a um **ferro-velho**. O dono vê o pó **brilhar azul** no escuro e fica fascinado: leva para dentro de casa, mostra a parentes e vizinhos e distribui pedaços.
+
 4. Pessoas passam o pó na pele, no corpo. Uma **menina de 6 anos** brinca com ele e come com as mãos contaminadas.
+
 5. **28 de setembro:** a esposa do dono do ferro-velho, desconfiada de que o pó estava adoecendo a família, leva os restos de ônibus até a Vigilância Sanitária.
+
 6. **29 de setembro:** um físico confirma com um detector: é radiação. Começa a resposta de emergência.
 
 Passaram-se **16 dias** entre a retirada da cápsula e a descoberta.
@@ -50,7 +56,3 @@ O depósito foi projetado para durar uns **300 anos**: são **dez meias-vidas** 
 Goiânia mostra que o perigo não está só em usinas e bombas. Fontes radioativas existem em hospitais, indústrias e universidades, e precisam de **controle do começo ao fim da vida útil**. Depois de 1987, o Brasil endureceu as regras de licenciamento e fiscalização de fontes, e o caso virou referência mundial em resposta a emergências radiológicas.
 
 Também mostra o lado humano: ninguém ali sabia o que era radiação. O brilho azul parecia mágico. **Informação também é proteção.**
-
----
-
-**Fontes:** [Secretaria de Saúde de Goiás, "História do Césio 137 em Goiânia"](https://goias.gov.br/saude/historia-do-cesio-137-em-goiania/), [Ministério Público Federal, linha do tempo do caso](https://www.mpf.mp.br/atuacao/como-e-a-atuacao-do-mpf/casos-de-destaque/casos-historicos/cesio-137/linha-do-tempo) e [Revista UFG](https://revistas.ufg.br/revistaufg/article/viewFile/48158/23497). As fontes divergem no volume de rejeitos e no número de vítimas ao longo dos anos.

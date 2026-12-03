@@ -7,60 +7,62 @@ series: radiacao
 series_order: 4
 ---
 
-Urânio tem fama de material mais perigoso do mundo. A resposta para a pergunta do título surpreende: **quase nada**. Mas o urânio é a peça central de reatores e bombas, e entender por que exige separar dois "tipos" dele.
+O urânio é o elemento natural mais pesado encontrado em quantidade apreciável na Terra e o único combustível nuclear que existe na natureza. A imagem pública do metal é dominada por bombas e acidentes, mas os riscos reais dependem muito da forma em que ele está: puro ou em minério, natural ou enriquecido, fresco ou já usado num reator, do lado de fora do corpo ou dentro dele. Este texto aborda a origem do elemento, sua física, sua toxicidade, a história dos Curie e o papel do urânio no Brasil.
 
-## Uma pedra preta e um casal famoso
+## Origem e abundância
 
-O urânio é o elemento 92 e é bem menos raro do que parece: há **cerca de 40 vezes mais urânio do que prata** na crosta terrestre. Como todos os elementos pesados, ele foi forjado em explosões de estrelas (supernovas), quando núcleos capturaram nêutrons em sequência.
+Elementos mais pesados que o ferro não se formam na fusão comum dentro das estrelas. O urânio nasce no chamado processo r (de "rápido"), em que núcleos capturam muitos nêutrons em frações de segundo. Esse processo ocorre em certos tipos de supernova e, como confirmaram as observações da fusão de estrelas de nêutrons GW170817, em 2017, também nessas colisões. Todo o urânio da Terra veio de eventos assim, anteriores à formação do Sistema Solar.
 
-Foi identificado em 1789 pelo químico alemão Martin Klaproth, que o batizou em homenagem ao planeta Urano, descoberto poucos anos antes. O minério mais comum é a **pechblenda** (uraninita), uma pedra preta e pesada que pode ter até ~88% de urânio.
+Na crosta terrestre, o urânio tem concentração média de 2 a 3 partes por milhão, cerca de 40 vezes mais que a prata. O decaimento do urânio, do tório e do potássio-40 é uma das principais fontes do calor interno do planeta, que mantém o manto em movimento e alimenta a tectônica de placas. Há cerca de 2 bilhões de anos, quando a proporção de U-235 era maior, a água subterrânea em jazidas de Oklo, no Gabão, chegou a sustentar reações de fissão naturais por centenas de milhares de anos, um fenômeno descoberto em 1972 por cientistas franceses.
 
-Em 1896, Henri Becquerel percebeu que sais de urânio velavam chapas fotográficas mesmo no escuro: era a **radioatividade**. Marie e Pierre Curie notaram que a pechblenda era **mais radioativa do que o urânio puro** e concluíram que havia algo a mais ali. Processando toneladas de minério, descobriram em 1898 dois elementos novos: o **polônio** (homenagem à Polônia, terra de Marie) e o **rádio**.
+## Descoberta e nome
 
-Vieram dois Nobel: Física em 1903, dividido com Becquerel, e Química em 1911, só para Marie.
+O químico alemão Martin Heinrich Klaproth identificou o urânio em 1789 ao analisar pechblenda e o batizou em homenagem a Urano, planeta descoberto por William Herschel oito anos antes. O que Klaproth isolou, na verdade, era um óxido; o metal só foi obtido em 1841 pelo francês Eugène-Melchior Péligot. Por mais de um século, o urânio serviu sobretudo para colorir vidros e cerâmicas de amarelo e verde fluorescentes. Em 1896, Henri Becquerel descobriu que sais de urânio velavam chapas fotográficas mesmo no escuro, inaugurando o estudo da radioatividade.
 
-## Os dois urânios
+## Isótopos, meia-vida e datação
 
-Todo urânio tem 92 prótons, mas o número de nêutrons varia. São 28 isótopos conhecidos, três deles naturais (234, 235 e 238), todos radioativos. Os dois que importam são:
+O urânio natural é composto por cerca de 99,27% de urânio-238 (meia-vida de 4,47 bilhões de anos), 0,72% de urânio-235 (704 milhões de anos) e traços de urânio-234. Como o U-235 decai mais rápido, a proporção entre os dois diminui com o tempo, e isso faz do urânio um relógio geológico. O método urânio-chumbo, aplicado a cristais de zircão, data rochas com precisão de poucos milhões de anos em bilhões; os zircões de Jack Hills, na Austrália, têm cerca de 4,4 bilhões de anos. Em 1956, Clair Patterson usou isótopos de chumbo de um meteorito para estabelecer a idade da Terra em cerca de 4,55 bilhões de anos, valor aceito até hoje. O carbono-14, com meia-vida de cerca de 5.730 anos, cobre outra escala: restos orgânicos de até aproximadamente 50 mil anos.
 
-| | Urânio-238 | Urânio-235 |
-| --- | --- | --- |
-| Quanto há no urânio natural | **99,27%** | **0,72%** |
-| Meia-vida | 4,5 bilhões de anos | 704 milhões de anos |
-| Sofre fissão com nêutrons lentos? | não | **sim (é "físsil")** |
-| Papel | massa do combustível; vira plutônio no reator | o que de fato sustenta a reação em cadeia |
+## A série de decaimento e o perigo do minério
 
-A meia-vida do urânio-238 é parecida com a idade da Terra, e por isso ele serve para **datar rochas antigas**, do mesmo jeito que o carbono-14 data restos de seres vivos de alguns milhares de anos.
+O U-238 não vira chumbo de uma vez. Ele passa por uma cadeia de 14 decaimentos, alfa e beta, até chegar ao chumbo-206 estável. No caminho aparecem o tório-234, o protactínio-234m, o rádio-226, o radônio-222 e o polônio-210, entre outros. Num minério antigo, todos esses "filhos" estão em equilíbrio com o urânio, e cada um contribui com a mesma atividade. Por isso uma pedra de pechblenda emite muitas vezes mais radiação que a mesma quantidade de urânio purificado, e boa parte dessa radiação é beta e gama, mais penetrante.
 
-O urânio-235 tem umas **600 vezes mais chance** de sofrer fissão ao absorver um nêutron. Ao absorvê-lo, se parte em dois núcleos menores, libera muita energia e solta **2 ou 3 nêutrons novos**. Se esses nêutrons partirem outros núcleos, temos uma **reação em cadeia**. Controlada, ela gera eletricidade; descontrolada, é uma bomba.
+O radônio, um gás, é o membro mais traiçoeiro da cadeia. Mineiros das minas de prata de Schneeberg e de Joachimsthal, na Europa Central, sofriam desde o século 16 de uma "doença da montanha" que hoje se sabe ser câncer de pulmão causado pelo radônio. No século 20, o mesmo se repetiu com mineiros de urânio nos EUA, entre eles muitos navajos, e na Europa Oriental. O radônio doméstico é hoje considerado a segunda maior causa de câncer de pulmão, depois do cigarro.
 
-## Enriquecer é separar
+## Tocar, comer e respirar
 
-Como o urânio-235 é raro, é preciso aumentar sua proporção. Isso é o **enriquecimento**:
+Um quilo de U-238 puro tem atividade de cerca de 12 milhões de becqueréis, quase toda em partículas alfa, que não atravessam a camada de células mortas da pele. Logo depois de purificado, o metal é relativamente pouco perigoso ao toque. Em algumas semanas, porém, os filhos imediatos (tório-234 e protactínio-234m) se acumulam e passam a emitir partículas beta energéticas. A dose na pele em contato direto com urânio metálico em equilíbrio fica na ordem de 2 mGy por hora: irrelevante num toque breve, mas suficiente para que normas de trabalho exijam luvas e limitem o tempo de manuseio.
 
-| Nível de urânio-235 | Uso |
-| --- | --- |
-| 0,7% (natural) | alguns reatores especiais, que usam água pesada |
-| **3 a 5%** | a maioria das usinas nucleares |
-| ~20% | reatores de pesquisa e de propulsão naval |
-| **~90%** | armas nucleares |
+Dentro do corpo, a situação muda. Inalado como pó insolúvel, o urânio pode ficar anos nos pulmões irradiando o tecido com partículas alfa. Ingerido ou inalado em formas solúveis, passa ao sangue e se deposita nos ossos e nos rins. O U-235 tem atividade específica cerca de 6,4 vezes maior que a do U-238, e o urânio altamente enriquecido é bem mais radioativo que o natural, sobretudo pelo U-234 que se concentra junto com o U-235 no enriquecimento.
 
-O método mais usado é a **centrífuga**. O urânio vira um gás (hexafluoreto de urânio, UF₆) e gira em cilindros a velocidades altíssimas. O urânio-238, um pouquinho mais pesado, vai para as bordas. Repetindo isso em cascatas de milhares de centrífugas, a proporção sobe aos poucos. Dominar essa tecnologia é dominar o caminho para a energia e para a bomba, e é por isso que ela aparece no centro da história do programa nuclear brasileiro (parte 9).
+## Toxicidade química
 
-## E se eu tocar?
+Como metal pesado, o urânio é tóxico independentemente da radioatividade. O alvo principal são os túbulos dos rins, que acumulam o urânio solúvel e podem sofrer lesões. Para o urânio natural, a toxicidade química costuma ser o efeito limitante, mais do que a radiação. A Organização Mundial da Saúde adota desde 2011 um valor-guia provisório de 30 microgramas por litro na água potável, o mesmo limite da Agência de Proteção Ambiental dos EUA; o Canadá usa 20 microgramas por litro. Estudos com populações que beberam por anos água de poços com concentrações altas encontraram alterações renais leves e reversíveis, sem doença renal grave. O uso de munições de urânio empobrecido em guerras, como no Golfo e nos Bálcãs, gerou controvérsias; avaliações do Programa das Nações Unidas para o Meio Ambiente encontraram contaminação localizada nos pontos de impacto, sem efeito amplo comprovado na saúde da população.
 
-O urânio-238 decai devagar e emite principalmente **partículas alfa**, que não atravessam a camada morta da pele. Um quilo de urânio-238 puro emite uns 12 milhões de partículas alfa por segundo, o que parece muito, mas, segundo o vídeo, segurá-lo dá uma dose da ordem da que já recebemos de fontes naturais. Um quilo de urânio-235 puro é cerca de 6 vezes mais ativo, mas quem tem isso nas mãos está montando uma bomba, e o problema passa a ser outro.
+## Enriquecimento e usos
 
-O perigo está em outros lugares:
+Como só o U-235 sofre fissão com nêutrons lentos, a maioria dos reatores usa urânio enriquecido a 3% a 5% de U-235. Reatores de pesquisa e de propulsão naval usam enriquecimentos maiores, e armas nucleares exigem cerca de 90%. O limite de 20% separa, por convenção internacional, o urânio de baixo enriquecimento do altamente enriquecido. A diferença de probabilidade de fissão é grande: com nêutrons térmicos, a seção de choque de fissão do U-235 é de cerca de 585 barns, enquanto a do U-238 é praticamente nula, porque ele só se parte com nêutrons rápidos.
 
-1. **Ingerir ou inalar:** dentro do corpo, as partículas alfa atingem tecido vivo diretamente.
-2. **Toxicidade química:** urânio é um **metal pesado**, como o chumbo, e faz mal aos rins. Ao tocar urânio, a toxicidade tende a dar efeitos mais imediatos que a radiação. Todo mundo ingere um pouquinho na comida e na água; nos EUA, o limite para água potável é de 30 microgramas por litro.
-3. **Os "filhos" do urânio:** ao decair, ele gera uma cadeia de elementos, entre eles rádio e radônio (um gás), que são bem mais ativos e emitem beta e gama, mais penetrantes. Por isso **uma rocha de urânio é mais perigosa do que o urânio puro**.
-4. **Combustível usado:** depois de passar por um reator, o urânio está cheio de **produtos da fissão**, como césio e estrôncio, muito mais radioativos que o urânio e com meias-vidas variadas. Aí sim, um contato sem proteção pode ser letal. É esse o motivo de tanta segurança nas usinas, e o lixo, que também é tóxico, não pode chegar à água nem à comida (veja a parte 11).
+O Brasil tem uma das maiores reservas de urânio do mundo, com mina em operação em Caetité (BA) e projeto em Santa Quitéria (CE). As Indústrias Nucleares do Brasil (INB) operam em Resende (RJ) a fábrica de combustível nuclear, com enriquecimento por ultracentrífugas desenvolvidas pela Marinha, e o Centro Industrial Nuclear de Aramar, em Iperó (SP), desenvolve a tecnologia para o submarino de propulsão nuclear.
 
-> Resumo da pergunta do título: tocar em urânio natural não é a melhor ideia do mundo, mas está longe de ser fatal. Lavar as mãos é obrigatório, e **nunca** respirar a poeira.
-{: .dica }
+## Os Curie, o polônio e o rádio
 
----
+Na tese de doutorado, Marie Curie mediu a radioatividade de vários minerais com um eletrômetro desenvolvido por Pierre e seu irmão Jacques. Notou que a pechblenda era mais ativa do que seu teor de urânio explicaria e concluiu que ela continha elementos desconhecidos. Em julho de 1898, o casal anunciou o polônio, nome escolhido em homenagem à Polônia, então dividida entre Rússia, Prússia e Áustria; em dezembro, o rádio. Para isolar o rádio, processaram toneladas de resíduos de pechblenda das minas de Joachimsthal e obtiveram, em 1902, cerca de um décimo de grama de cloreto de rádio. Por massa, o rádio-226 é cerca de 3 milhões de vezes mais ativo que o U-238. O casal dividiu o Nobel de Física de 1903 com Becquerel, e Marie recebeu sozinha o Nobel de Química de 1911, sendo até hoje a única pessoa premiada em duas ciências diferentes.
 
-**Fonte estudada:** [O que acontece se você tocar em urânio (vídeo no YouTube)](https://www.youtube.com/watch?v=lOVeFSwPagY).
+## Combustível novo e combustível usado
+
+Um elemento combustível novo, de urânio levemente enriquecido, pode ser manuseado com luvas. Depois de alguns anos no reator, o mesmo elemento sai cheio de produtos de fissão, como iodo-131, césio-137 e estrôncio-90, e de elementos transurânicos como o plutônio. Logo após ser retirado, ele é milhões de vezes mais radioativo do que quando entrou e produz tanto calor que precisa ficar anos em piscinas de resfriamento; sem blindagem, a dose a curta distância seria letal em segundos a minutos. Essa diferença explica a segurança das usinas e a necessidade de depósitos geológicos para o combustível usado.
+
+## Referências
+
+- AGENCY FOR TOXIC SUBSTANCES AND DISEASE REGISTRY (ATSDR). Toxicological Profile for Uranium. Atlanta: U.S. Department of Health and Human Services, 2013.
+- ORGANIZAÇÃO MUNDIAL DA SAÚDE. Guidelines for Drinking-water Quality. 4. ed. incorporando o primeiro e o segundo adendos. Genebra: OMS, 2022.
+- ORGANIZAÇÃO MUNDIAL DA SAÚDE. Depleted Uranium: Sources, Exposure and Health Effects. WHO/SDE/PHE/01.1. Genebra: OMS, 2001.
+- UNITED NATIONS ENVIRONMENT PROGRAMME. Depleted Uranium in Kosovo: Post-Conflict Environmental Assessment. Genebra: UNEP, 2001.
+- OECD NUCLEAR ENERGY AGENCY; INTERNATIONAL ATOMIC ENERGY AGENCY. Uranium 2022: Resources, Production and Demand (Red Book). Paris: OECD, 2023.
+- CURIE, Marie. Recherches sur les substances radioactives. Tese (Doutorado). Paris: Faculté des Sciences de Paris, 1903.
+- QUINN, Susan. Marie Curie: A Life. Nova York: Simon & Schuster, 1995.
+- PATTERSON, Clair. Age of meteorites and the earth. Geochimica et Cosmochimica Acta, v. 10, n. 4, p. 230-237, 1956.
+- NATIONAL NUCLEAR DATA CENTER. NuDat: dados nucleares de meia-vida e decaimento. Brookhaven National Laboratory. Disponível em: <https://www.nndc.bnl.gov/nudat3/>. Acesso em: 3 dez. 2026.
+- INDÚSTRIAS NUCLEARES DO BRASIL (INB). Ciclo do combustível nuclear. Disponível em: <https://www.inb.gov.br>. Acesso em: 3 dez. 2026.
+- GAUTHIER-LAFAYE, F.; HOLLIGER, P.; BLANC, P.-L. Natural fission reactors in the Franceville basin, Gabon. Geochimica et Cosmochimica Acta, v. 60, n. 23, p. 4831-4852, 1996.

@@ -10,9 +10,11 @@ A energia do núcleo atômico é um poder enorme, **para o bem ou para o mal**. 
 ## Ordem de leitura
 
 {% assign parts = site.posts | where: "series", "radiacao" | sort: "series_order" -%}
-<ol class="series-index">
+<p class="series-cta"><a href="{{ parts.first.url | relative_url }}" class="btn btn--primary" data-series-cta="radiacao">Começar pela parte 1</a></p>
+
+<ol class="series-index" data-series="radiacao">
 {%- for p in parts -%}
-<li><a href="{{ p.url | relative_url }}"><span class="series-index__n">{{ p.series_order }}</span><span class="series-index__body"><strong>{{ p.title }}</strong><small>{{ p.description }}</small></span></a></li>
+<li data-part="{{ p.url }}"><a href="{{ p.url | relative_url }}"><span class="series-index__n">{{ p.series_order }}</span><span class="series-index__body"><strong>{{ p.title }}</strong><small>{{ p.description }}</small></span></a></li>
 {%- endfor -%}
 </ol>
 
@@ -86,12 +88,3 @@ A energia do núcleo atômico é um poder enorme, **para o bem ou para o mal**. 
 | 1993 | Especialistas propõem os avisos do depósito WIPP |
 | 1998 | Brasil adere ao TNP |
 | Daqui a 10 mil anos | Fim do prazo de perigo do lixo do WIPP |
-
-## Sobre as fontes
-
-A base desta série são **11 vídeos do YouTube**, estudados a partir das legendas. Para cada vídeo, fiz um resumo detalhado, e depois juntei tudo num estudo consolidado com a linha do tempo e as ligações entre os temas. Cada post lista o vídeo que usou. Um dos vídeos não tinha legenda nenhuma e ficou de fora por enquanto.
-
-Também conferi os números mais importantes em fontes oficiais (OMS, UNSCEAR, AIEA), acrescentei uma parte sobre o acidente de Goiânia, que os vídeos só citam de passagem, e complementei alguns pontos, como o caso Petrov na parte 10.
-
-> Legendas automáticas erram nomes e números. Corrigi o que o contexto deixava claro e, onde as fontes divergem, deixei a divergência explícita. Trate doses e estimativas como **ordem de grandeza**.
-{: .nota }

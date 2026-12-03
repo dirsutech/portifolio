@@ -1,0 +1,20 @@
+{%- comment -%}
+  Lista de posts em que cada série aparece uma vez só (series-item.html).
+  Parâmetros: posts (obrigatório), limit (opcional), skip_series (opcional:
+  true para esconder séries, ex. quando já estão em destaque na página).
+{%- endcomment -%}
+{%- assign _done = "" -%}
+{%- assign _count = 0 -%}
+{%- for post in include.posts -%}
+  {%- if include.limit and _count >= include.limit -%}{%- break -%}{%- endif -%}
+  {%- if post.series -%}
+    {%- if include.skip_series -%}{%- continue -%}{%- endif -%}
+    {%- assign _key = "|" | append: post.series | append: "|" -%}
+    {%- if _done contains _key -%}{%- continue -%}{%- endif -%}
+    {%- assign _done = _done | append: _key -%}
+    {% include series-item.html series=post.series %}
+  {%- else -%}
+    {% include post-item.html post=post %}
+  {%- endif -%}
+  {%- assign _count = _count | plus: 1 -%}
+{%- endfor -%}

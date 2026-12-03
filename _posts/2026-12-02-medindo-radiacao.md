@@ -7,92 +7,63 @@ series: radiacao
 series_order: 2
 ---
 
-Dizer que algo "é radioativo" não diz nada sobre o perigo. A banana é radioativa. O pé de elefante de Chernobyl também. A diferença está nos números, e para lê-los é preciso conhecer três grandezas.
+As fontes de radiação ionizante vão de uma banana às explosões mais violentas do universo, numa escala que cobre dezenas de ordens de grandeza. Para que essa escala faça sentido, é preciso saber o que está sendo comparado: quanto um material emite, quanto disso chega até nós e quanto o corpo de fato absorve. Este texto explica essas grandezas e percorre essa escala com dados de agências de proteção radiológica, de relatórios de acidentes e da astrofísica.
 
-## Três perguntas, três unidades
+## Três maneiras de medir a radiação
 
-| Pergunta | Grandeza | Unidade |
-| --- | --- | --- |
-| Quantos núcleos decaem por segundo? | **Atividade** | becquerel (Bq) |
-| Quanto a radiação ioniza o ar em volta? | **Exposição** | roentgen (R), unidade antiga |
-| Quanta energia o corpo absorveu? | **Dose absorvida** | gray (Gy) |
-| Qual o efeito biológico dessa energia? | **Dose efetiva** | sievert (Sv) |
+A atividade de uma fonte é o número de desintegrações por segundo, medida em becquerel (1 Bq = uma desintegração por segundo). A unidade antiga, o curie, foi definida a partir de 1 grama de rádio-226 e vale 37 bilhões de becqueréis. A atividade de uma quantidade de material depende da meia-vida do isótopo: quanto mais curta a meia-vida, mais desintegrações por segundo para a mesma massa. Por isso o rádio, com meia-vida de cerca de 1.600 anos, é milhões de vezes mais ativo que o urânio-238, com meia-vida de 4,5 bilhões de anos.
 
-- **1 becquerel** é um decaimento por segundo. É uma unidade pequena: o corpo humano tem uns 4.000 Bq de potássio-40 natural. A unidade antiga, o **curie** (homenagem aos Curie), vale 37 bilhões de Bq.
-- **1 gray** é 1 joule de energia absorvido por quilo de tecido.
-- **1 sievert** corrige o gray pelo tipo de radiação e pelo órgão atingido. A mesma energia em partículas **alfa** causa cerca de **20 vezes** mais estrago que em raios gama.
+A exposição mede quanto a radiação X ou gama ioniza o ar e tem como unidade histórica o roentgen. A dose mede a energia depositada no corpo: dose absorvida em gray (Gy), e dose equivalente ou efetiva em sievert (Sv), que leva em conta o tipo de radiação e a sensibilidade de cada órgão. Para efeitos agudos, o que importa é tanto a dose total quanto a taxa de dose, isto é, a dose recebida por unidade de tempo. Uma fonte puntual obedece à lei do inverso do quadrado: dobrar a distância reduz a taxa de dose a um quarto. Esse é o motivo de a distância, ao lado do tempo de exposição e da blindagem, ser um dos três pilares da proteção radiológica.
 
-> Uma analogia: a **atividade** é quantas gotas caem de uma torneira por segundo. A **dose** é quanta água você recebeu na cabeça. Estar longe da torneira, ou debaixo de um guarda-chuva, muda tudo.
-{: .dica }
+## A radiação que recebemos só por existir
 
-Na prática, quase sempre se fala em **milisievert (mSv)**, a milésima parte, e **microsievert (µSv)**, a milionésima parte.
+Segundo o UNSCEAR, a dose média mundial de fontes naturais é de cerca de 2,4 mSv por ano. Cerca de metade vem da inalação de radônio, um gás radioativo que sai do solo e se acumula em ambientes fechados. O restante vem dos raios cósmicos, dos minerais do solo e das construções, e de isótopos dentro do próprio corpo, principalmente potássio-40 e carbono-14. Há lugares com fundo muito mais alto: as praias de areia monazítica de Guarapari, no Espírito Santo, são um exemplo brasileiro conhecido, e em Ramsar, no Irã, algumas casas chegam a dezenas de vezes a média mundial. Um voo transatlântico acrescenta algumas centenas de microsieverts por ano a quem voa com frequência, e tripulações aéreas estão entre os trabalhadores com maior exposição ocupacional.
 
-## A escala
+A "dose equivalente de uma banana" (cerca de 0,1 µSv) é uma unidade informal criada para divulgação, baseada no potássio-40 da fruta. Ela ajuda a dar noção de escala, mas tem um limite: o corpo regula a quantidade de potássio, e comer mais bananas não aumenta a dose acumulada de forma proporcional.
 
-Os valores abaixo são **ordens de grandeza** típicas. Exames e exposições variam bastante.
+## Os cadernos de Marie Curie
 
-| Exposição | Dose aproximada |
-| --- | --- |
-| Comer uma banana | 0,1 µSv |
-| Raio X odontológico | ~5 µSv |
-| Raio X de tórax | ~20 a 100 µSv |
-| Voo longo de avião (radiação cósmica) | ~50 µSv |
-| **Radiação natural de um ano inteiro** | **~2,4 a 3 mSv** |
-| Tomografia de abdômen | ~10 mSv |
-| Limite anual para quem trabalha com radiação | 20 mSv |
-| Menor dose com aumento de câncer comprovado | ~100 mSv |
-| Começam enjoo e queda de células do sangue | ~1 Sv (1.000 mSv) |
-| Letal para metade das pessoas em 30 dias, sem tratamento (a "dose letal 50/30") | ~4 a 5 Sv |
-| Pé de elefante de Chernobyl em 1986, por hora | dezenas de Sv ou mais |
-| Fonte de cobalto-60 de radioterapia, de perto, **por segundo** | dezenas de Sv |
+Marie Curie trabalhou durante décadas com rádio e polônio sem proteção, e seus cadernos, roupas e móveis ficaram contaminados com rádio-226. Os cadernos estão na Biblioteca Nacional da França, guardados em caixas forradas de chumbo, e quem deseja consultá-los precisa assinar um termo de responsabilidade e usar equipamento de proteção. Como a meia-vida do rádio é de cerca de 1.600 anos, a contaminação continuará praticamente igual por séculos. O risco maior, porém, não é a radiação gama que alcança o leitor a distância, e sim tocar e eventualmente ingerir ou inalar partículas contaminadas.
 
-> Um jeito divertido de sentir a escala, usado nos vídeos: se uma banana dá 0,1 µSv, **1 Sv equivale a 10 milhões de bananas**. Um ano inteiro de radiação natural, a umas 20 a 30 mil bananas.
-{: .dica }
+Marie Curie morreu em 1934 de anemia aplástica, muito provavelmente causada pela exposição prolongada à radiação, que incluía também o trabalho com aparelhos de raios X em hospitais de campanha na Primeira Guerra Mundial.
 
-> A radiação natural vem do radônio que sai do solo, dos raios cósmicos, das rochas e do próprio corpo. A média mundial clássica é **2,4 mSv por ano**. Uma revisão de 2026 do comitê científico da ONU (UNSCEAR) elevou a estimativa para cerca de **3 mSv**, por usar dados melhores, e não porque a radiação aumentou.
-{: .nota }
+## O Pé de Elefante de Chernobyl
 
-## Os casos extremos
+O Pé de Elefante é uma massa de cório, mistura solidificada de combustível nuclear, aço, concreto, areia e zircônio fundidos, que escorreu do reator destruído e endureceu num corredor sob a unidade 4. Foi encontrado em dezembro de 1986. As medições da época indicavam cerca de 8 mil a 10 mil roentgens por hora perto da superfície, o que corresponde a algo como 80 a 100 Gy por hora. Nesse ritmo, a dose que mata metade dos expostos (cerca de 4,5 Gy) seria atingida em poucos minutos.
 
-**O diário de Marie Curie.** Mais de um século depois, os cadernos de laboratório de Marie Curie ainda estão contaminados com rádio-226, cuja meia-vida é de 1.600 anos. Eles ficam guardados em caixas de chumbo, e quem quer consultá-los usa proteção e assina um termo de responsabilidade. O vídeo estudado calcula que uma hora de leitura daria cerca de 60 mSv, o equivalente a mais de mil raios X de tórax.
+A radioatividade caiu bastante desde então, porque os isótopos de meia-vida curta decaem primeiro; dez anos depois, a emissão já era cerca de um décimo da inicial. O Pé também está se desfazendo em pó, o que cria um problema diferente: partículas radioativas que podem ser inaladas. Vale lembrar que ele é só a parte mais fotografada de massas de cório maiores que existem sob o reator.
 
-**O pé de elefante.** É uma massa de combustível derretido, areia e concreto (o **cório**) que escorreu para o porão do reator de Chernobyl e esfriou. Quando foi encontrado, segundos ao lado dele já causavam sintomas, e poucos minutos bastavam para uma dose letal. O vídeo usa números ainda mais dramáticos (1 Sv a cada 2 segundos). Um estudo de 2015 estimou que ele está hoje milhares de vezes menos ativo, mas ainda emite o equivalente a alguns raios X **por segundo**.
+## Fontes de cobalto-60 e o acidente de Goiânia
 
-**Fontes de cobalto-60.** Cabem na palma da mão e são usadas em radioterapia, na esterilização de alimentos e materiais médicos e para inspecionar estruturas. São a coisa mais radioativa que os humanos produzem de propósito. Uma fonte desprotegida é tão intensa que o aviso de segurança é literal: **solte e corra**. Segundos de contato podem ser fatais.
+O cobalto-60 é produzido em reatores e emite dois raios gama de alta energia a cada decaimento, com meia-vida de cerca de 5,3 anos. Fontes seladas de cobalto-60 e de césio-137 são usadas em radioterapia, na esterilização de material médico e alimentos e em radiografia industrial. As maiores têm atividades de centenas a milhares de terabecqueréis e são classificadas pela AIEA na Categoria 1, a de fontes capazes de causar morte em minutos a horas de contato direto. Em contato com uma fonte desse porte, taxas de dose de dezenas de sieverts por segundo são fisicamente plausíveis; a um metro de distância, a taxa cai milhares de vezes. Em 2007, a ISO e a AIEA criaram um símbolo complementar, com ondas de radiação, uma caveira e uma pessoa correndo, para ser colocado dentro dos equipamentos e avisar quem os desmonta sem saber ler o trífolio tradicional.
 
-> Existem núcleos ainda mais radioativos, como o hidrogênio-7 ou o oganessônio-294. Mas eles duram frações de segundo: somem antes de poderem virar uma "fonte".
-{: .nota }
+O Brasil tem o exemplo mais conhecido do perigo dessas fontes. Em setembro de 1987, em Goiânia, dois catadores retiraram de um aparelho de radioterapia abandonado uma cápsula com cerca de 93 gramas de cloreto de césio-137 (aproximadamente 50 TBq). O pó, que brilhava em azul no escuro, foi distribuído entre parentes e vizinhos. Quatro pessoas morreram, entre elas a menina Leide das Neves, de seis anos; 249 tiveram contaminação significativa e mais de 112 mil foram monitoradas no Estádio Olímpico. A AIEA considera o caso um dos piores acidentes radiológicos do mundo. Acidentes semelhantes com fontes de cobalto-60 ocorreram em Ciudad Juárez, no México (1984), e em Samut Prakan, na Tailândia (2000).
 
-**Fora da Terra.** O disco de gás que gira em volta de um buraco negro emite raios X intensíssimos: segundo o vídeo, a 10 milhões de km (30 vezes a distância da Terra à Lua), a dose passaria de 700 Sv **por segundo**. No topo da escala estão as **explosões de raios gama**, provavelmente nascidas do colapso de estrelas muito pesadas. A energia sai em dois feixes estreitos e, em segundos, supera o que o Sol emitirá em toda a sua vida. Uma delas a algumas centenas de anos-luz poderia afetar a vida na Terra.
+## Elementos superpesados: muito radioativos, mas efêmeros
 
-## As três regras de proteção
+Isótopos como o hidrogênio-7 ou o oganessônio-294 têm meias-vidas de frações mínimas de segundo (no caso do oganessônio, menos de um milésimo de segundo). Isso lhes dá uma atividade específica enorme, mas eles são produzidos poucos átomos de cada vez em aceleradores e desaparecem quase instantaneamente. Nunca formam uma quantidade capaz de expor alguém. Por isso, dizer que algo é "mais radioativo" depende de considerar a atividade, a quantidade de material e o tempo que ele dura.
 
-Quem trabalha com radiação segue três princípios simples:
+## Buracos negros e discos de acreção
 
-1. **Tempo:** quanto menos tempo exposto, menor a dose.
-2. **Distância:** a dose cai com o **quadrado** da distância. Dobrar a distância divide a dose por quatro.
-3. **Blindagem:** colocar papel, acrílico, chumbo, água ou concreto entre você e a fonte, conforme o tipo de radiação.
+Buracos negros não emitem luz, mas a matéria que espirala em torno deles forma um disco de acreção que, aquecido por atrito e compressão a milhões de graus, emite raios X intensos. Os núcleos galácticos ativos e os quasares, alimentados por buracos negros supermassivos, estão entre os objetos mais luminosos do universo. Estimativas de dose perto de um disco de acreção dependem muito do modelo e do buraco negro escolhido e servem apenas como ordens de grandeza. O buraco negro do centro da Via Láctea, Sagitário A\*, é hoje relativamente calmo e está a cerca de 26 mil anos-luz de nós.
 
-A regra da distância, em código:
+## Explosões de raios gama
 
-```python
-def dose_a_distancia(dose_a_1m, distancia_m):
-    """Lei do inverso do quadrado (fonte pontual, sem blindagem)."""
-    return dose_a_1m / distancia_m ** 2
+As explosões de raios gama foram descobertas por acaso no fim dos anos 1960 por satélites militares americanos Vela, criados para detectar testes nucleares soviéticos no espaço. Hoje se sabe que existem dois tipos principais. As longas, que duram mais de dois segundos, vêm do colapso do núcleo de estrelas muito massivas e estão associadas a certas supernovas. As curtas vêm da fusão de duas estrelas de nêutrons, como confirmou a observação conjunta de ondas gravitacionais e de um surto de raios gama em agosto de 2017 (evento GW170817). Em ambos os casos, a energia sai em jatos estreitos; só vemos as explosões cujos jatos apontam para a Terra.
 
-dose_a_distancia(100, 1)   # 100  -> a 1 metro
-dose_a_distancia(100, 2)   # 25   -> a 2 metros, 4x menos
-dose_a_distancia(100, 10)  # 1    -> a 10 metros, 100x menos
-```
+Em outubro de 2022, a explosão GRB 221009A, apelidada de BOAT ("a mais brilhante de todos os tempos"), ocorreu a cerca de 2 bilhões de anos-luz e ainda assim perturbou a ionósfera terrestre. Uma explosão desse tipo dentro da nossa galáxia, a poucos milhares de anos-luz e com o jato apontado para cá, poderia destruir boa parte da camada de ozônio por anos, expondo a superfície a ultravioleta intenso. Em 2004, Adrian Melott e colegas levantaram a hipótese de que um evento assim tenha contribuído para a extinção em massa do fim do Ordoviciano, há cerca de 440 milhões de anos. A hipótese é debatida e não tem confirmação direta; a explicação mais aceita para aquela extinção continua sendo uma glaciação.
 
-## Resumo
+## Referências
 
-- **Becquerel** mede a fonte, **gray** mede a energia absorvida e **sievert** mede o efeito no corpo.
-- A vida normal já traz alguns mSv por ano, e exames médicos ficam na mesma faixa.
-- O perigo agudo começa na casa do **sievert inteiro**, mil vezes acima disso.
-
-Na próxima parte: o que exatamente essa energia faz com as células.
-
----
-
-**Fontes:** [As coisas mais radioativas do universo (vídeo no YouTube)](https://www.youtube.com/watch?v=VBMO4b7p1EU) e o [comunicado da ONU sobre a revisão do UNSCEAR](https://unis.unvienna.org/unis/en/pressrels/2026/unisous453.html). As doses de exames variam conforme o equipamento e a fonte consultada.
+- UNSCEAR. Sources and Effects of Ionizing Radiation. UNSCEAR 2008 Report, v. I, Annex B: Exposures of the public and workers from various sources of radiation. Nova York: Nações Unidas, 2010.
+- INTERNATIONAL ATOMIC ENERGY AGENCY. The Radiological Accident in Goiânia. Viena: IAEA, 1988.
+- INTERNATIONAL ATOMIC ENERGY AGENCY. Dangerous Quantities of Radioactive Material (D-Values). EPR-D-VALUES 2006. Viena: IAEA, 2006.
+- INTERNATIONAL ATOMIC ENERGY AGENCY. New Symbol Launched to Warn Public About Radiation Dangers. Viena: IAEA, 15 fev. 2007.
+- SICH, Alexander R. The Chornobyl accident revisited: source term analysis and reconstruction of events during the active phase. Tese (Doutorado). Cambridge: Massachusetts Institute of Technology, 1994.
+- MELOTT, A. L. et al. Did a gamma-ray burst initiate the late Ordovician mass extinction? International Journal of Astrobiology, v. 3, n. 1, p. 55-61, 2004.
+- THOMAS, B. C. et al. Terrestrial ozone depletion due to a Milky Way gamma-ray burst. The Astrophysical Journal Letters, v. 622, p. L153-L156, 2005.
+- PIRAN, T.; JIMENEZ, R. Possible role of gamma ray bursts on life extinction in the universe. Physical Review Letters, v. 113, 231102, 2014.
+- ABBOTT, B. P. et al. Gravitational waves and gamma-rays from a binary neutron star merger: GW170817 and GRB 170817A. The Astrophysical Journal Letters, v. 848, L13, 2017.
+- BURNS, E. et al. GRB 221009A: The BOAT. The Astrophysical Journal Letters, v. 946, L31, 2023.
+- OKUNO, Emico; YOSHIMURA, Elisabeth M. Física das Radiações. São Paulo: Oficina de Textos, 2010.
+- KNOLL, Glenn F. Radiation Detection and Measurement. 4. ed. Hoboken: Wiley, 2010.
